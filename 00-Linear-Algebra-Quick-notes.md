@@ -4,13 +4,13 @@ Assuming the dimension of matrix A,B,C are right for the below arithmetic operat
 
 $$
 \begin{alignat*}{4}
-&&A+B&= B+A &&\text{Addition is commutative}\\
+&&A+B&= B+A &&\text{addition is commutative}\\
 \\
-&&A(B+C)&= AB+AC &&\text{Multiplication is distributive}\\
+&&A(B+C)&= AB+AC &&\text{multiplication is distributive}\\
 \\
 &&A(BC)&= (AB)C &&\text{multiplication is associative}\\
 \\
-&&AB &\ne BA &&\text{Multiplication is NOT commutative}\\
+&&AB &\ne BA &&\text{multiplication is NOT commutative}\\
 \end{alignat*}
 $$
 
