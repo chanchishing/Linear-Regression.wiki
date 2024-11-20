@@ -35,6 +35,7 @@ $$
 
 $$
   \begin{alignat*}{3}
+        y             &=& X                  & \vec{\beta} &\\
         \begin{pmatrix}
            y_{1} \\
            y_{2} \\
