@@ -10,7 +10,8 @@ $$
 \\
 &&A(BC)&= (AB)C &&\text{multiplication is associative}\\
 \\
-&&AB &\ne BA &&\text{multiplication is NOT commutative}\\
+&&AB &\ne BA &&\text{multiplication is NOT commutative,} \\
+&& & &&\text{except for special case that A or B is } \mathbb{I} \text{ or} \mathbb{0} \\
 \end{alignat*}
 $$
 
