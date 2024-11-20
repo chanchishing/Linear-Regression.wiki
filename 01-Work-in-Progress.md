@@ -13,6 +13,14 @@ $$
 $$
 
 
+$$
+\begin{pmatrix} 
+y_1  \\ 
+y_2  \\ 
+\vdots \\
+y_n  
+\end{pmatrix} 
+$$
 
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
