@@ -47,10 +47,10 @@ $$
                            \ \vdots \\
                            1 \ \ x_{n,1}\\ 
                            \end{pmatrix}    & \begin{pmatrix}
-                                                  y_{1} \\
-                                                  y_{2} \\
+                                                  \beta_{0} \\
+                                                  \beta_{1} \\
                                                   \vdots \\
-                                                   y_{n}
+                                                  \beta_{p}
                                                \end{pmatrix} &
   \end{alignat*}
 $$
