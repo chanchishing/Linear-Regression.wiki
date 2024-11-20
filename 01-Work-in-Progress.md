@@ -24,10 +24,10 @@ $$
            \vdots \\
            y_{n}
          \end{pmatrix} &=& \begin{pmatrix} 
-                           1 \ \ \ x_{1,1} \ \ \ x_{1,2} \\
-                           1 \ \ \ x_{2,1} \ \ \ x_{2,2} \\
-                           \vdots  \ \ \vdots  \ \ \ \vdots  \\
-                           1 \ \ \ x_{n,1} \ \ \ x_{n,2} \\ 
+                           1 \ \ \ x_{1,1} \ \ \ x_{1,2} \ \ \cdots \\
+                           1 \ \ \ x_{2,1} \ \ \ x_{2,2} \ \ \cdots \\
+                           \vdots  \ \ \vdots  \ \ \ \vdots \ \ \ \ddots \\
+                           1 \ \ \ x_{n,1} \ \ \ x_{n,2} \ \ \cdots \\ 
                            \end{pmatrix}    & \begin{pmatrix}
                                                   \beta_{0} \\
                                                   \beta_{1} \\
