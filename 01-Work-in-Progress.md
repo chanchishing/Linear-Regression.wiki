@@ -13,25 +13,7 @@ $$
 $$
 
 
-$$
-\begin{pmatrix} 
-y_1  \\ 
-y_2  \\ 
-\vdots \\
-y_n  
-\end{pmatrix} 
-$$
 
-$$
-  \begin{align}
-    y &= \begin{bmatrix}
-           x_{1} \\
-           x_{2} \\
-           \vdots \\
-           x_{m}
-         \end{bmatrix}
-  \end{align}
-$$
 
 $$
   \begin{alignat*}{3}
