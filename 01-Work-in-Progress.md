@@ -1,3 +1,7 @@
+## The Linear Regression Model
+
+
+
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
 
