@@ -1,6 +1,6 @@
 ## Basic Arithmetic Rules
 
-Assuming the dimension of matrix A,B,C are right for the below arithmetic operations
+Assuming the dimension of matrix A,B,C are right and inverse of matrix exists if the operation involves matrix inverse:
 
 $$
 \begin{alignat*}{4}
@@ -16,6 +16,10 @@ $$
 &&(A^T)^T &= A && \\
 \\
 &&(AB)^T &= B^TA^T && \\
+\\
+&&(A^-1)^-1 &= A && \\
+\\
+&&(AB)^{-1} &= B^{-1}A^{-1} && \\
 \end{alignat*}
 $$
 
