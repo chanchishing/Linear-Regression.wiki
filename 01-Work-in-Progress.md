@@ -8,7 +8,7 @@ $$
 
 $$
 \begin{alignat*}{7}
-&&\vec{y} &= X & \vec{\beta} &+ &  \vec{\epsilon} &&\text{addition is commutative}\\
+&&\vec{y} &= X & \vec{\beta} &+ &  \vec{\epsilon} && \\
 \end{alignat*}
 $$
 
