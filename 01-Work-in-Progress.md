@@ -34,13 +34,18 @@ $$
 $$
 
 $$
-  \begin{alignat*}{2}
-        \begin{bmatrix}
-           x_{1} \\
-           x_{2} \\
+  \begin{alignat*}{3}
+        \begin{pmatrix}
+           y_{1} \\
+           y_{2} \\
            \vdots \\
-           x_{m}
-         \end{bmatrix} &=y
+           y_{n}
+         \end{pmatrix} &=& \begin{pmatrix} 
+                           1 \\
+                           1 \\
+                           \vdots \\
+                           1 \\ 
+                           \end{pmatrix}    & \vec{\beta} &
   \end{alignat*}
 $$
 
