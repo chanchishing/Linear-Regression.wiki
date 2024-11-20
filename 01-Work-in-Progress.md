@@ -46,7 +46,12 @@ $$
                            1 \ \ x_{2,1}\\
                            \ \vdots \\
                            1 \ \ x_{n,1}\\ 
-                           \end{pmatrix}    & \vec{\beta} &
+                           \end{pmatrix}    & \begin{pmatrix}
+                                                  y_{1} \\
+                                                  y_{2} \\
+                                                  \vdots \\
+                                                   y_{n}
+                                               \end{pmatrix} &
   \end{alignat*}
 $$
 
