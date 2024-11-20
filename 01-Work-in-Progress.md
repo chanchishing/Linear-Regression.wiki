@@ -22,6 +22,28 @@ y_n
 \end{pmatrix} 
 $$
 
+$$
+  \begin{align}
+    y &= \begin{bmatrix}
+           x_{1} \\
+           x_{2} \\
+           \vdots \\
+           x_{m}
+         \end{bmatrix}
+  \end{align}
+$$
+
+$$
+  \begin{alignat*}{2}
+        \begin{bmatrix}
+           x_{1} \\
+           x_{2} \\
+           \vdots \\
+           x_{m}
+         \end{bmatrix} &=y
+  \end{alignat*}
+$$
+
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
 
