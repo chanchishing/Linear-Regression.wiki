@@ -41,10 +41,10 @@ $$
            \vdots \\
            y_{n}
          \end{pmatrix} &=& \begin{pmatrix} 
-                           1 \\
-                           1 \\
-                           \vdots \\
-                           1 \\ 
+                           1 \ \ x_{1,1}\\
+                           1 \ \ x_{2,1}\\
+                           \ \vdots \\
+                           1 \ \ x_{n,1}\\ 
                            \end{pmatrix}    & \vec{\beta} &
   \end{alignat*}
 $$
