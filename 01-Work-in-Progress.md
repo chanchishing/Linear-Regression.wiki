@@ -1,6 +1,6 @@
 ## The Linear Regression Model
 
-To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible
+To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
 
 $$
 \begin{alignat*}{4}
@@ -10,7 +10,8 @@ $$
 
 - $\vec{y}$ contains the measured (observed) of the response variable, we make $n$ observation
 - $X$, often refer as the Design Matrix.  It contains the measured (observed) values of the predictor variables with the first column all set to $1$.  Assuming there is $p$ predictor variable we made $n$ observation, the Design Matrix is a $n$ x $(p+1)$ matrix  
-- $\vec{\beta}$ contains the parameters (weight) of ... 
+- $\vec{\beta}$ contains the parameters (weight) of each predictor variable and the intercept $\beta_0$ 
+- $\vec{\epsilon}$ contains the (random) error term that associated with each observation 
 
 
 Expand out the above matrix and vectors the equation can be written as 
