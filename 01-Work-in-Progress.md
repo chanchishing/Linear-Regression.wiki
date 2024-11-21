@@ -10,7 +10,7 @@ $$
 
 - $\vec{y}$ contains the measured (observed) of the response variable, we make $n$ observation
 - $X$, often refer as the Design Matrix.  It contains the measured (observed) values of the predictor variables with the first column all set to $1$.  Assuming there is $p$ predictor variable we made $n$ observation, the Design Matrix is a $n$ x $(p+1)$ matrix  
-- $\vec{\beta}$ contains the parameter (weight) of ... 
+- $\vec{\beta}$ contains the parameters (weight) of ... 
 
 
 Expand out the above matrix and vectors the equation can be written as 
