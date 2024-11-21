@@ -47,6 +47,8 @@ $$
 
 ### Least Square
 
+The quantity, residual, defined as difference between the predicted value and the actual values of the response variable i.e $residual_i=y_i-\vec{x_i}^T\vec{\hat{\beta}}$
+
 To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that
 
 $$
