@@ -16,8 +16,8 @@ $$
 
 
 $$
-  \begin{alignat*}{4}
-        ~~~~\vec{y}          &=& ~~~~~~~~~~~~~~~~~~~~~~~~~ X                  & ~~~~~ \vec{\beta} & + & \\
+  \begin{alignat*}{5}
+        ~~~~\vec{y}          &=& ~~~~~~~~~~~~~~~~~~~~~~~~~ X                  & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
         \begin{pmatrix}
            y_{1} \\
            y_{2} \\
@@ -33,7 +33,12 @@ $$
                                                   \beta_{1} \\
                                                   \vdots \\
                                                   \beta_{p}
-                                               \end{pmatrix} & + &
+                                               \end{pmatrix} & + &  \begin{pmatrix}
+                                                                       \epsilon_{0} \\
+                                                                       \epsilon_{1} \\
+                                                                       \vdots \\
+                                                                       \epsilon_{p}
+                                                                     \end{pmatrix} & \\
   \end{alignat*}
 $$
 
