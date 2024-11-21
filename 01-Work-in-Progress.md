@@ -1,5 +1,7 @@
 ## The Linear Regression Model
 
+### Set up
+
 To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
 
 $$
@@ -42,6 +44,17 @@ $$
                                                                      \end{pmatrix} & \\
   \end{alignat*}
 $$
+
+### Least Square
+
+To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that
+
+$$
+\begin{alignat*}{4}
+&&arg\ \min_{\vec{\beta}} \Vert \vec{y}-X\vec{\beta} \Vert &= (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \\
+\end{alignat*}
+$$
+
 
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
