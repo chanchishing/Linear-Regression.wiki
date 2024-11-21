@@ -1,19 +1,14 @@
 ## The Linear Regression Model
 
+To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible
+
 $$
 \begin{alignat*}{4}
 &&\vec{y} &= X \vec{\beta} + \vec{\epsilon} && \\
 \end{alignat*}
 $$
 
-$$
-\begin{alignat*}{7}
-&&\vec{y} &= X & \vec{\beta} &+ &  \vec{\epsilon} && \\
-\end{alignat*}
-$$
-
-
-
+Expand the above matrix and vector can be written as 
 
 $$
   \begin{alignat*}{5}
