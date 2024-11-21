@@ -4,11 +4,14 @@ To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possibl
 
 $$
 \begin{alignat*}{4}
-&&\vec{y} &= X \vec{\beta} + \vec{\epsilon} && \\
+&&\vec{y} &= X \vec{\beta} + \vec{\epsilon} && \text{where}\\
 \end{alignat*}
 $$
 
-Expand the above matrix and vector can be written as 
+- $\vec{y}$ contains the measured (observed) of the response variable, we make $n$ observation
+
+
+Expand out the above matrix and vectors can be written as 
 
 $$
   \begin{alignat*}{5}
