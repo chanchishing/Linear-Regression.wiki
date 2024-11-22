@@ -59,10 +59,20 @@ To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possibl
 
 $$
 \begin{alignat*}{4}
-&&arg\ \min_{\vec{\beta}} \Vert \vec{y}-X\vec{\beta} \Vert &= (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \\
+&&arg\ \min_{\vec{\beta}} (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \\
 \end{alignat*}
 $$
 
+Differentiating the SSR formula above with respect to $\vec{\beta}$ and setting to zero, it gives 
+
+$$
+\begin{alignat*}{4}
+&& X^TX\hat{\vec{\beta}}  &= X^T\vec{y}  && \\
+&& \hat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+\end{alignat*}
+$$
+
+ 
 
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
