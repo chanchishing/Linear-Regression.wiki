@@ -47,10 +47,6 @@ $$
 
 ### Least Square
 
-The quantity, residual, defined as difference between the predicted value and the actual values of the response variable i.e $residual_i=y_i-\vec{x_i}^T\vec{\hat{\beta}}$
-
-To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that
-
 Since $\vec{\epsilon}=\vec{y}- X\vec{\beta}$, the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
 
 $$
@@ -59,8 +55,7 @@ $$
 \end{alignat*}
 $$
 
-
-We define the best estimate of $\vec{\beta}$ as the one which minimize the sum of the squarred errors:
+To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that minimize the sum of the squared error:
 
 $$
 \begin{alignat*}{4}
