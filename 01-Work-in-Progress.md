@@ -51,6 +51,17 @@ The quantity, residual, defined as difference between the predicted value and th
 
 To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that
 
+The **S**um of the **S**quared **E**rrors (**SSR**) can be defined as:
+
+$$
+\begin{alignat*}{4}
+&& \sum{\epsilon_i^2}  &= \vec{\epsilon}^T\vec{\epsilon}  &&= (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) \\
+\end{alignat*}
+$$
+
+
+We define the best estimate of $\vec{\beta}$ as the one which minimize the sum of the squarred errors:
+
 $$
 \begin{alignat*}{4}
 &&arg\ \min_{\vec{\beta}} \Vert \vec{y}-X\vec{\beta} \Vert &= (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \\
