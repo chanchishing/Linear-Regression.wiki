@@ -35,6 +35,8 @@ $$
 $$
 \begin{alignat*}{4}
 &&TSS &= \sum_{i=1}^n (y_i - \overline{y})^2 && \\
+&&    &= ESS + RSS && \\
+
 \end{alignat*}
 $$
 
