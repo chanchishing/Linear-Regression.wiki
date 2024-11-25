@@ -35,7 +35,20 @@ $$
 $$
 \begin{alignat*}{4}
 &&TSS &= \sum_{i=1}^n (y_i - \overline{y})^2 && \\
+\\
+\\
+&&TSS &= ESS +RSS &&\text{by some allergic manipulation} \\
 \end{alignat*}
 $$
 
-## Coefficent of determination $R^2$
+## Coefficient of Determination $R^2$
+
+**Coefficient of Determination** (**$R^2$**) is defined as:
+
+$$
+\begin{alignat*}{4}
+&&R^2 &= 1 - \frac{RSS} {TSS} && \\
+\end{alignat*}
+$$
+
+$R^2$ is between $0$ and $1$. If the model is correct, $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
