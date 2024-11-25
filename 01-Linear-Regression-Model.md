@@ -77,6 +77,9 @@ $$
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
 
+https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a
+
+
 $$
 H = X(X^TX)^{-1}X^{T}
 $$
