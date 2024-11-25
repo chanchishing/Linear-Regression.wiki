@@ -20,7 +20,7 @@ $$
 
 ## ESS Explained Sum of Squares
 
-**E**xplained **S**um of **S**quares (RSS) is the squared sum of the difference between the predicted response value and the average of the actual response value (Note: We can predict the response by just using the the average of actual response value without doing regression).  ESS measure the variability that explained by the by the regression model.
+**E**xplained **S**um of **S**quares (ESS) is the squared sum of the difference between the predicted response value and the average of the actual response value (Note: We can predict the response by just using the the average of actual response value without doing regression).  ESS measure the variability that explained by the by the regression model.
 
 $$
 \begin{alignat*}{4}
