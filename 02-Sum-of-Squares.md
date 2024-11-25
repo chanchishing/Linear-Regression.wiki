@@ -17,3 +17,13 @@ $$
 &&ESS &= \sum_{i=1}^n (\hat{y_i} - \overline{y})^2 && \\
 \end{alignat*}
 $$
+
+## TSS Total Sum of Squares
+
+**T**otal **S**um of **S**quares (TSS) is the squared sum of the difference between the individual observed actual response and the average of the actual response value.  TSS measure the variability of the actual data.
+
+$$
+\begin{alignat*}{4}
+&&TSS &= \sum_{i=1}^n (y_i - \overline{y})^2 && \\
+\end{alignat*}
+$$
