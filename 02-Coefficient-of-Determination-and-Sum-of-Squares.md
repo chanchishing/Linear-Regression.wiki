@@ -51,7 +51,7 @@ $$
 \end{alignat*}
 $$
 
-$R^2$ is between $0$ and $1$. If the model **is correct**, $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
+$R^2$ is between $0$ and $1$. If the model **is correct** (see "misleading" paragraph below), $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
 
 <br>
 
