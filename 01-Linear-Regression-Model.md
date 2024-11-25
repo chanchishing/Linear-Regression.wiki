@@ -63,11 +63,11 @@ $$
 \end{alignat*}
 $$
 
-Differentiating the SSR formula above with respect to $\vec{\beta}$ and setting to zero, it gives 
+Differentiating the SSR formula above with respect to $\vec{\beta}$ and setting to zero, it gives the below, commonly referred as the **Normal Equation**
 
 $$
 \begin{alignat*}{4}
-&& X^TX\hat{\vec{\beta}}  &= X^T\vec{y}  && \\
+&& X^TX\hat{\vec{\beta}}  &= X^T\vec{y}  && \text{Normal Equation}\\
 && \hat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
 \end{alignat*}
 $$
@@ -80,7 +80,7 @@ $$
 H = X(X^TX)^{-1}X^{T}
 $$
 
-From the Least Square formula above, note after getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
+From the Least Square set-up formula above, note after getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
  
 $$
 \begin{alignat*}{4}
@@ -90,6 +90,6 @@ $$
 \end{alignat*}
 $$
 
-The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\hat{\vec{y}}$.  $\hat{\vec{y}}$ spans in the column space of X. 
+The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\hat{\vec{y}}$ spaning in the column space of X. 
 
 https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a
