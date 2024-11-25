@@ -8,6 +8,16 @@ $$
 \end{alignat*}
 $$
 
+It can be shown that the variance of a linear regression module can be estimated in terms of RSS:
+
+$$
+\begin{alignat*}{4}
+&&\hat{\sigma^2} &= \frac{RSS} {n-(p+1)} && \text{where } n \text{ and }p \text{ are the number of sample and predictor variable respectively}\\
+\end{alignat*}
+$$
+
+
+
 ## ESS Explained Sum of Squares
 
 **E**xplained **S**um of **S**quares (RSS) is the squared sum of the difference between the predicted response value and the average of the actual response value (Note: We can predict the response by just using the the average of actual response value without doing regression).  ESS measure the variability that explained by the by the regression model.
