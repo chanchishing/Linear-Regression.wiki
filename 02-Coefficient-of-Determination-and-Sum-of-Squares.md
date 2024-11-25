@@ -47,7 +47,12 @@ $$
 $$
 \begin{alignat*}{4}
 &&R^2 &= 1 - \frac{RSS} {TSS} && \\
+&&    &= \frac{ESS} {TSS} \\ 
 \end{alignat*}
 $$
 
-$R^2$ is between $0$ and $1$. If the model is correct, $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
+$R^2$ is between $0$ and $1$. If the model **is correct**, $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
+
+$R^2$ can be misleading if:
+- The underling model is not actually a linear model
+- The model is "over-fitted', $R^2$ tends to increase with the number of predictors even the predictors is not related to the response variable, therefore $R^2$ is not suitable to compare models with different numbers of predictors.  A model including unnecessary predictors is  refered as "over-fitted"
