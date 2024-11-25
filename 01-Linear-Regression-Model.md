@@ -72,7 +72,15 @@ $$
 \end{alignat*}
 $$
 
+After getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
  
+$$
+\begin{alignat*}{4}
+&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}  && \\
+&&                &= X(X^TX)^{-1}X^T\vec{y}  &&\\
+\end{alignat*}
+$$
+
 
 ## Hat Matrix
 Hat matrix, $H$, of Linear Regression is defined a
