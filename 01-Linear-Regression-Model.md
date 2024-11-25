@@ -92,6 +92,6 @@ $$
 
 The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\hat{\vec{y}}$ spaning in the column space of X. 
 
-Since $H$ is a project matrix, it is idempotent. i.e. H=HH, (A vector projection does not change if it is projected again using the same projection, as it is already projected)
+Since $H$ is a project matrix, it is idempotent. i.e. H=HH, (A vector projection does not change if it is projected again using the same projection matrix, as it is already projected.)
   
 (Reference: https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a)
