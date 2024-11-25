@@ -8,7 +8,7 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that the variance of a linear regression module can be estimated in terms of RSS and it is an unbiased estimator:
+It can be shown that the variance of a linear regression module can be estimated in terms of RSS as below and it is an unbiased estimator:
 
 $$
 \begin{alignat*}{4}
