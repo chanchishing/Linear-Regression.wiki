@@ -72,22 +72,24 @@ $$
 \end{alignat*}
 $$
 
-After getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
- 
-$$
-\begin{alignat*}{4}
-&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}      &&\because~ \vec{y} = X\vec{\beta}\\
-&&                &= X~(X^TX)^{-1}X^T\vec{y} &&\because~ \hat{\vec{\beta}} = (X^TX)^{-1}X^T\vec{y}\\
-\end{alignat*}
-$$
-
-
-## Hat Matrix
-Hat matrix, $H$, of Linear Regression is defined a
-
-https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a
+## Hat Matrix and Projection
+Hat matrix, $H$, of Linear Regression is defined as
 
 
 $$
 H = X(X^TX)^{-1}X^{T}
 $$
+
+From the Least Square formula above, note after getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
+ 
+$$
+\begin{alignat*}{4}
+&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}      &&\because~ \vec{y} = X\vec{\beta}\\
+&&                &= X~(X^TX)^{-1}X^T\vec{y} &&\because~ \hat{\vec{\beta}} = (X^TX)^{-1}X^T\vec{y}\\
+&&                &= H\vec{y}                &&\because~ \text{definition of Hat matrix}\\
+\end{alignat*}
+$$
+
+The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\hat{\vec{y}}$.  $\hat{\vec{y}}$ spans in the column space of X. 
+
+https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a
