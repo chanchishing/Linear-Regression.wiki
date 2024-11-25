@@ -37,3 +37,5 @@ $$
 &&TSS &= \sum_{i=1}^n (y_i - \overline{y})^2 && \\
 \end{alignat*}
 $$
+
+## Coefficent of determination $R^2$
