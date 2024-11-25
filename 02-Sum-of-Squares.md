@@ -1,1 +1,19 @@
 ## RSS Residual Sum of Squares
+
+**R**esidual **S**um of **S**quares (RSS) is the squared sum of the difference between actual response value and predicted response value.  RSS measure the variability that cannot be explained by the regression model.
+
+$$
+\begin{alignat*}{4}
+&&RSS &= \sum_{i=1}^n (y_i- \hat{y_i})^2 && \\
+\end{alignat*}
+$$
+
+## ESS Explained Sum of Squares
+
+**E**xplained **S**um of **S**quares (RSS) is the squared sum of the difference between the predicted response value and the average of the actual response value (Note: We can predict the response by just using the the average of actual response value without doing regression).  ESS measure the variability that explained by the by the regression model.
+
+$$
+\begin{alignat*}{4}
+&&ESS &= \sum_{i=1}^n (\hat{y_i} - \overline{y})^2 && \\
+\end{alignat*}
+$$
