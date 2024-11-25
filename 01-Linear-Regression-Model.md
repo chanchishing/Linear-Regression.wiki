@@ -76,8 +76,8 @@ After getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of 
  
 $$
 \begin{alignat*}{4}
-&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}  && \\
-&&                &= X(X^TX)^{-1}X^T\vec{y}  &&\\
+&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}      &&\because~ \vec{y} = X\vec{\beta}\\
+&&                &= X~(X^TX)^{-1}X^T\vec{y} &&\because~ \hat{\vec{\beta}} = (X^TX)^{-1}X^T\vec{y}\\
 \end{alignat*}
 $$
 
