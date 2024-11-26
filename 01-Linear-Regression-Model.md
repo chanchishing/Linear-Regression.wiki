@@ -72,7 +72,7 @@ $$
 \end{alignat*}
 $$
 
-The case that the inverse of $(X^TX)$ not exist is referred as **non-identifiability** in Linear Regression.  Non-identifiability occurs when some of predictors are highly co-related (collinearity) or a predictor is a scaler multiple of another predictor.
+The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\hat{vec{beta}}$.  Non-identifiability occurs when some of predictors are highly co-related (collinearity) or a predictor is a scaler multiple of another predictor.
 
 ## Hat Matrix and Projection
 Hat matrix, $H$, of Linear Regression is defined as
