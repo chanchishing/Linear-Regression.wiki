@@ -47,7 +47,7 @@ $$
 
 ### Model Assumptions
 
-For a Linear Regress Model to be (usable) accurate, the below assumptions should (generally) be met.
+For a Linear Regress Model to be (usable) accurate, the below assumptions should (generally) be met in the decreasing order of importance.
 
 - Linearity, the response variable can be represent by a linear equation
 
@@ -71,14 +71,19 @@ $$
 
 $$
 \begin{alignat*}{4}
-&&var(y_i) &= \sigma^2  && \text{For all } i \text{.  Note: there is no subscript for } \sigma,\ \sigma \text{ is the same for all } i\\
-&&var(\epsilon_i) &= \sigma^2  && \\
+&&Var(y_i) &= \sigma^2  && \text{For all } i \text{.  Note: there is no subscript for } \sigma,\ \sigma \text{ is the same for all } i\\
+&&Var(\epsilon_i) &= \sigma^2  && \\
 \end{alignat*}
 $$
 
 
-- Normality
+- Normality, observed response is normally distributed
 
+$$
+\begin{alignat*}{4}
+&&y_i &\sim (,\sigma^2)  && \\
+\end{alignat*}
+$$
 
 ### Least Square
 
