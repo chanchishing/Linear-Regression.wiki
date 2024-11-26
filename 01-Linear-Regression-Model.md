@@ -149,10 +149,12 @@ Since $H$ is also a project matrix, it is idempotent. i.e. H=HH, (A vector proje
 
 ### Sample Distribution of Least Square Estimator
 
-It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a Normal Distribution
+It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with mean equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
 
 $$
 \begin{alignat*}{4}
 && \hat{\vec{\beta}}  &\sim N(\vec{\beta},\sigma^2(X^TX)^{-1})  &&\\
 \end{alignat*}
 $$
+
+Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimension (p+1)x(p+1), where the diagonal element of the matrix is the variance of $\beta_i$ and the upper/lower triangle elements are the covariance between the $\beta$'s.  
