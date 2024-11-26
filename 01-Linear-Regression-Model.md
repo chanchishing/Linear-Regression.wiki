@@ -122,7 +122,7 @@ $$
 
 The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\hat{vec{beta}}$.  Non-identifiability occurs when some of predictors are collinearity related or a predictor is a scaler multiple of another predictor.
 
-## Hat Matrix and Projection
+### Hat Matrix and Projection
 Hat matrix, $H$, of Linear Regression is defined as
 
 
@@ -145,3 +145,14 @@ The Hat matrix, $H$, can be thought as the project matrix projecting observation
 Since $H$ is also a project matrix, it is idempotent. i.e. H=HH, (A vector projection does not change if it is projected again using the same projection matrix, as it is already projected.)
   
 (Reference: https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a)
+
+
+### Sample Distribution of Least Square Estimator
+
+It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a Normal Distribution
+
+$$
+\begin{alignat*}{4}
+&& \hat{\vec{\beta}}  &\sim N(\vec{\beta},\sigma^2(X^TX)^{-1})  &&\\
+\end{alignat*}
+$$
