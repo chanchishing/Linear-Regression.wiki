@@ -67,7 +67,14 @@ $$
 $$
 
 
-- Homoscedasticity (constant variance)
+- Homoscedasticity (constant variance), variance of observation is the same (a constant)
+
+$$
+\begin{alignat*}{4}
+&&var(y_i) &= \sigma^2  && \text{For all } i \text{.  Note: there is no subscript for } \sigma,\ \sigma \text{ is the same for all } i\\
+\end{alignat*}
+$$
+
 
 - Normality
 
