@@ -45,6 +45,25 @@ $$
   \end{alignat*}
 $$
 
+### Model Assumptions
+
+For a Linear Regress Model to be (usable) accurate, if the below assumptions are (generally) met.
+
+- Linearity, the response variable can be represent by a linear equation
+
+$$
+\begin{alignat*}{4}
+&&\vec{y} &= X \vec{\beta} + \vec{\epsilon} && \\
+\end{alignat*}
+$$
+
+- Independence
+
+- Homoscedasticity (constant variance)
+
+- Normality
+
+
 ### Least Square
 
 Since $\vec{\epsilon}=\vec{y}- X\vec{\beta}$, the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
