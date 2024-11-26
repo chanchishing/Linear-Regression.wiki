@@ -57,7 +57,15 @@ $$
 \end{alignat*}
 $$
 
-- Independence
+- Independence, each observation $y_i$ is independent (therefore the error $\epsilon_i$ captured between observations are also independent).  i.e.  
+
+$$
+\begin{alignat*}{4}
+&&Cov(y_i,y_j) &= 0  && \text{where } i \ne j\\
+&&Cov(\epsilon_i,\epsilon_j) &= 0  && \text{where } i \ne j\\
+\end{alignat*}
+$$
+
 
 - Homoscedasticity (constant variance)
 
