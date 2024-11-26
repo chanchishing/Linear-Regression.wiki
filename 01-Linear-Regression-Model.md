@@ -77,11 +77,11 @@ $$
 $$
 
 
-- Normality, observed response is normally distributed
+- Normality, observed response is independent and identically normally distributed
 
 $$
 \begin{alignat*}{4}
-&&y_i &\sim (,\sigma^2)  && \\
+&&y_i &\overset{\text{iid}}{\sim} (\beta_0+\beta_1x_1+\beta_2x_2+\cdots+\beta_px_p~,\sigma^2)  && \\
 \end{alignat*}
 $$
 
