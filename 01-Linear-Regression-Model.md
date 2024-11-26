@@ -76,6 +76,14 @@ $$
 \end{alignat*}
 $$
 
+- Expectation of error, $\epsilon_i$, is zero 
+
+$$
+\begin{alignat*}{4}
+&&E(\epsilon_i) &=0 && \\
+\end{alignat*}
+$$
+ 
 
 - Normality, observed response is independent and identically normally distributed
 
