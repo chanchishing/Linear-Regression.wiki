@@ -47,7 +47,7 @@ $$
 
 ### Model Assumptions
 
-For a Linear Regress Model to be (usable) accurate, if the below assumptions are (generally) met.
+For a Linear Regress Model to be (usable) accurate, the below assumptions should (generally) be met.
 
 - Linearity, the response variable can be represent by a linear equation
 
