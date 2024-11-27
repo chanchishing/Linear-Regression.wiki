@@ -176,15 +176,6 @@ It can be shown that the test statistics of $\beta_j$ is as follow and it follow
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\\
-&& & \text{where the expression } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j} \\
-&& & \text{And the standard error estimator of } \hat{\beta_j} \text{ is} \\
-&& \widehat{std.\ error(\hat{\beta_j})} &= \sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]} &&\\
-\end{alignat*}
-$$
-
-$$
-\begin{alignat*}{4}
 && \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \text{where the expression } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j}\\
 \end{alignat*}
 $$
