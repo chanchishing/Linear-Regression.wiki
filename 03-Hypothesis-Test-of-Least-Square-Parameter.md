@@ -33,7 +33,7 @@ $$
 \end{alignat*}
 $$
 
-Where the expression $\widehat{std.\ error(\hat{\beta_j})}$ is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]}$
+Where the denominator expression  $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]}$
 
 $$
 \begin{alignat*}{4}
@@ -41,7 +41,9 @@ $$
 \end{alignat*}
 $$
 
+$\hat{\sigma^2}$ is 
 
+The subscript $jj$ in ${(X^TX)}_{jj}^{-1}$, denote taking the diagonal element from the variance covariance matrix of the normal distribution of $\hat{\vec{\beta}} \sim N(\vec{\beta},\sigma^2(X^TX)^{-1})$.
 
 
 
