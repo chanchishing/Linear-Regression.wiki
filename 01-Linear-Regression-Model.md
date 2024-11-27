@@ -157,6 +157,7 @@ $$
 \end{alignat*}
 $$
 
+
 Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimension (p+1)x(p+1), where the diagonal element of the matrix is the variance of $\beta_i$ and the upper/lower triangle elements are the covariance between different $\beta$'s.  
 
 ### Hypothesis test of Least Square parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
@@ -175,6 +176,7 @@ It can be shown that the test statistics involving $\beta_j$ as follow and follo
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{xxx}} & \sim t(n-(p+1)) &&\\
+&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\\
 \end{alignat*}
 $$
+
