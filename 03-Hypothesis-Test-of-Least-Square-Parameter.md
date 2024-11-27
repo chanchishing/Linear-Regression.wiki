@@ -37,7 +37,7 @@ Where the denominator expression  $\widehat{std.\ error(\hat{\beta_j})}$  is the
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\sqrt{{[\hat{\sigma^2}{(X^TX)}^{-1}]}_{jj}}} &\sim t(n-(p+1)) && \\
+&& \frac {\hat{\beta_j}-c} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
 \end{alignat*}
 $$
 
