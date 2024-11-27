@@ -42,7 +42,7 @@ $$
 \end{alignat*}
 $$
 
-Note: $\hat{\sigma^2}$ can be calculated from RSS, $\hat{\sigma^2} = \cfrac{RSS} {n-(p+1)}$ (Reference:RSS)
+Note: $\hat{\sigma^2}$ can be calculated from RSS, $\hat{\sigma^2} = \cfrac{RSS} {n-(p+1)}$ [Reference:RSS]
 
 The subscript $jj$ in ${(X^TX)}_{jj}^{-1}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
