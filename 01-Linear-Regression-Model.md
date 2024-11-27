@@ -147,46 +147,7 @@ Since $H$ is also a project matrix, it is idempotent. i.e. H=HH, (A vector proje
 (Reference: https://medium.com/@vladimirmikulik/why-linear-regression-is-a-projection-407d89fd9e3a)
 
 
-### Sample Distribution of Least Square Estimator
 
-We can view the Least Square Estimator as a random variable $\hat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
-
-$$
-\begin{alignat*}{4}
-&& \hat{\vec{\beta}}  &\sim N(\vec{\beta},\sigma^2(X^TX)^{-1})  &&\\
-\end{alignat*}
-$$
-
-
-Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimension (p+1)x(p+1), where the diagonal element of the matrix is the variance of $\beta_i$ and the upper/lower triangle elements are the covariance between different $\beta$'s.  
-
-### Hypothesis test of Least Square parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
-
-With the Sample Distribution of Least Square Estimator we can construct hypothesis test on whether $\beta_j$ value is equal to $0$ or not. If there is no significant evidence that $\beta_j$ is not zero, it may be worthwhile to consider removing the corresponding $x_j$ predictor variable from the model.
-
-Let's set up a two tailed test that the  null hypothesis is $\beta_j=c$, where $c=0$ and the alternative hypothesis is $\beta_j \ne c$
-
-$$
-\begin{alignat*}{4}
-&& H_0:\beta_j=c &vs ~~H_1:\beta_j \ne c &&\text{ where }c=0\\
-\end{alignat*}
-$$
-
-It can be shown that the test statistics of $\beta_j$ is as follow and it follows the t-distribution with degree of freedom $(n-(p+1))$:
-
-$$
-\begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \\
-\end{alignat*}
-$$
-
-Where the expression $\widehat{std.\ error(\hat{\beta_j})}$ is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]}$
-
-$$
-\begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]}} &\sim t(n-(p+1)) && \\
-\end{alignat*}
-$$
 
 
 
