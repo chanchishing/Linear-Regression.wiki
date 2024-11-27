@@ -30,14 +30,15 @@ It can be shown that the test statistics of $\beta_j$ is as below and it follows
 $$
 \begin{alignat*}{4}
 && \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \\
+&& \frac {\hat{\beta_j}} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \because c=0\\
 \end{alignat*}
 $$
 
-Where the denominator expression  $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
+Where the denominator term $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And it can be shown that the standard error estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
 
 $$
 \begin{alignat*}{4}
-&& \cfrac {\hat{\beta_j}-c} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
+&& \cfrac {\hat{\beta_j}} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
 \end{alignat*}
 $$
 
