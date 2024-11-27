@@ -171,5 +171,10 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that $beta_j$ follow the t-distribution as below:
+It can be shown that the test statistics involving $\beta_j$ as follow and follow the t-distribution with degree of freedom $(n-(p+1))$:
 
+$$
+\begin{alignat*}{4}
+&& \frac {\hat{\beta_j}-c} {\widehat{xxx}} & \sim t(n-(p+1)) &&\\
+\end{alignat*}
+$$
