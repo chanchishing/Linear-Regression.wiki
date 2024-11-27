@@ -170,3 +170,6 @@ $$
 && H_0:\beta_j=c &vs ~~H_1:\beta_j \ne c &&\text{ where }c=0\\
 \end{alignat*}
 $$
+
+It can be shown that $beta_j$ follow the t-distribution as below:
+
