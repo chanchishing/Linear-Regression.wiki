@@ -176,7 +176,8 @@ It can be shown that the test statistics involving $\beta_j$ as follow and follo
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\text{where}\\
+&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\text{where } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j}\\
+\\
 && \widehat{std.\ error(\hat{\beta_j})} &=  &&\\
 \end{alignat*}
 $$
