@@ -172,12 +172,13 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that the test statistics involving $\beta_j$ as follow and follow the t-distribution with degree of freedom $(n-(p+1))$:
+It can be shown that the test statistics of $\beta_j$ is as follow and it follows the t-distribution with degree of freedom $(n-(p+1))$:
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\text{where } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j}\\
-\\
+&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) &&\\
+&& &\text{where the expression } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j} &&\\
+&& &\text{And the standard error estimator of } \hat{\beta_j} \text{ is} &&\\
 && \widehat{std.\ error(\hat{\beta_j})} &= \sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]} &&\\
 \end{alignat*}
 $$
