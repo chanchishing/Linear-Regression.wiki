@@ -33,11 +33,11 @@ $$
 \end{alignat*}
 $$
 
-Where the denominator expression  $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{{[\hat{\sigma^2}{(X^TX)}^{-1}]}_{jj}}$
+Where the denominator expression  $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And the standard error estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
+&& \cfrac {\hat{\beta_j}-c} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
 \end{alignat*}
 $$
 
