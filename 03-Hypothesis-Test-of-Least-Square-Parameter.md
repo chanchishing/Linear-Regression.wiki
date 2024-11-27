@@ -25,7 +25,7 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that the test statistics of $\beta_j$ is as follow and it follows the t-distribution with degree of freedom $(n-(p+1))$:
+It can be shown that the test statistics of $\beta_j$ is as below and it follows the t-distribution with degree of freedom $(n-(p+1))$:
 
 $$
 \begin{alignat*}{4}
