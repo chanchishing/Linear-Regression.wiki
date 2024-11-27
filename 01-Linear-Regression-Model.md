@@ -158,3 +158,15 @@ $$
 $$
 
 Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimension (p+1)x(p+1), where the diagonal element of the matrix is the variance of $\beta_i$ and the upper/lower triangle elements are the covariance between different $\beta$'s.  
+
+### Hypothesis test of Least Square parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
+
+With the Sample Distribution of Least Square Estimator we can construct hypothesis test on whether $\beta_j$ value is equal to $0$ or not. If there is no significant evidence that $\beta_j$ is not zero, it may be worthwhile to consider removing the corresponding $x_j$ predictor variable from the model.
+
+Let's set up a two tailed test that the  null hypothesis is $\beta_j=c$, where $c=0$ and the alternative hypothesis is $\beta_j \ne c$
+
+$$
+\begin{alignat*}{4}
+&& H_0:\beta_j=c &vs ~~H_1:\beta_j \ne c &&\text{ where }c=0\\
+\end{alignat*}
+$$
