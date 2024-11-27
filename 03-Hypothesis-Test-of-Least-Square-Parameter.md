@@ -29,12 +29,12 @@ It can be shown that the test statistics of $\beta_j$ is as below and it follows
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \\
-&& \frac {\hat{\beta_j}} {\widehat{std.\ error(\hat{\beta_j})}} & \sim t(n-(p+1)) && \because c=0\\
+&& \frac {\hat{\beta_j}-c} {\widehat{s.e.(\hat{\beta_j})}} & \sim t(n-(p+1)) && \\
+&& \frac {\hat{\beta_j}} {\widehat{s.e.(\hat{\beta_j})}} & \sim t(n-(p+1)) && \because c=0\\
 \end{alignat*}
 $$
 
-Where the denominator term $\widehat{std.\ error(\hat{\beta_j})}$  is the standard error estimator of $\hat{\beta_j}$ ;And it can be shown that the standard error estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
+Where the denominator term $\widehat{s.e.(\hat{\beta_j})}$  is the **s**tandard **e**rror estimator of $\hat{\beta_j}$ ;And it can be shown that the **s**tandard **e**rror estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
 
 $$
 \begin{alignat*}{4}
@@ -44,7 +44,7 @@ $$
 
 $\hat{\sigma^2}$ is 
 
-The subscript $jj$ in ${(X^TX)}_{jj}^{-1}$, denote taking the diagonal element from the variance covariance matrix of the normal distribution of $\hat{\vec{\beta}} \sim N(\vec{\beta},\sigma^2(X^TX)^{-1})$, which is the variance of $\beta_j$.
+The subscript $jj$ in ${(X^TX)}_{jj}^{-1}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
 
 
