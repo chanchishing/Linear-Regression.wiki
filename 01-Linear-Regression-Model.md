@@ -194,7 +194,6 @@ $$
 \begin{alignat*}{4}
 && & \text{where the expression } \widehat{std.\ error(\hat{\beta_j})} \text{ is the standard error estimator of }\hat{\beta_j} && \\
 && & \text{And the standard error estimator of } \hat{\beta_j} \text{ is } \sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]} && \\
-&&\frac {\hat{\beta_j}-c} {\sqrt{[\hat{\sigma^2}{(X^TX)}_{jj}^{-1}]}} &\sim t(n-(p+1)) && \\
 \end{alignat*}
 $$
 
