@@ -1,4 +1,4 @@
-## Basic Arithmetic Rules
+# Basic Arithmetic Rules
 
 Assuming the dimension of matrix A,B,C are right and inverse of matrix exists if the operation involves matrix inverse:
 
