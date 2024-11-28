@@ -50,6 +50,16 @@ The subscript $jj$ in ${\left[ \hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote
 
 ## Caveat of t-test on parameter estimator
 
-We can 
+Running t-test for each of the $\beta$ in the regression model can be troublesome.  Note $\alpha$ of a hypothesis is the probability of committing Type 1 error.  The probability of committing 1 of more type I error of coducting $n$ test on $n$ parameter is:
+
+$$
+\begin{alignat*}{4}
+&& P(\text{Commit 1 or more Type 1 error for n parameter}) &= 1 - P(\text{Commit no Type I error for n parameter}) && \\
+&&  &= 1 - P(\text{Commit no Type I error for a parameter})^n && \text{Error of each parameter are independent}\\
+&&  &= 1 - (1-\alpha)^n && \text{Probabiliy of commit Type I error is } \alpha\\
+\end{alignat*}
+$$
+
+
 
 
