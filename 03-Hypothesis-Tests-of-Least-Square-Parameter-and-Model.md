@@ -64,3 +64,21 @@ $$
 \end{alignat*}
 $$
 
+## F-test for Regression Model
+
+To avoid the caveats for t-test on regression parameter, we can conduct a F-test on two regression model with different number of parameters to see which model is doing a better job.
+
+Let $\Omega$ be the "Full" model will all the $p$ numbers of predictors; And $\omega$ be the "Reduced" (simpler) with $q$ predictors, where $q \lt p$, which means $\omega$ is lesser no. of predictors than $\Omega$:
+
+$$
+\begin{alignat*}{4}
+&& \Omega : Y_i  &= \beta_0 + \beta_1x_1 + \beta_1x_2 + \cdots + \beta_1x_p  && \\
+&& \omega : Y_i  &= \beta_0 + \beta_1x_1 + \beta_1x_2 + \cdots + \beta_1x_q  &&; q \lt p \\
+\end{alignat*}
+$$ 
+
+
+
+It can be shown the 
+
+Frist set up the null and alternative hypothesis .
