@@ -54,8 +54,8 @@ Running t-test for each of the $\beta$ in the regression model can be troublesom
 
 $$
 \begin{alignat*}{4}
-&& P(\text{Commit 1 or more Type I error for n parameter}) &= 1 - P(\text{Commit no Type I error for n parameter}) && \\
-&&  &= 1 - P(\text{Commit no Type I error for 1 parameter})^n && \because \text{Error of each parameter are independent}\\
+&& P(\text{Commit 1 or more Type I error for n parameter}) &= 1 - P(\text{No error for n parameter}) && \\
+&&  &= 1 - P(\text{No error for 1 parameter})^n && \because \text{Error of each parameter are independent}\\
 &&  &= 1 - (1-\alpha)^n &&\because \text{Probabiliy of commit Type I error is } \alpha\\
 &&  &= 1 - (1-0.05)^{10} && \text{For example, } \alpha=0.05 n=10\\
 &&  &= 0.4 && \text{There is $40\\%$ chance that a least 1 of the 10 t-test is incorrect!}
