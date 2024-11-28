@@ -90,6 +90,6 @@ It is found that the RSS of $\Omega$ and $\omega$ follow the F-Distribution in t
 
 $$
 \begin{alignat*}{4}
-&&\cfrac {\frac{RSS_\omega-RSS_\Omega}{p-q}} {\frac{RSS_\Omega} {(n-(p+1))}}  &\sim F(p-q,~n-(p+1)) && \\
+&&\frac {\frac{RSS_\omega-RSS_\Omega}{(p-q)}} {\frac{RSS_\Omega} {(n-(p+1))}}  &\sim F(p-q,~n-(p+1)) && \\
 \end{alignat*}
 $$
