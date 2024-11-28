@@ -48,6 +48,8 @@ we can get $\hat{\sigma^2}$ from [RSS](../wiki/02-Coefficient-of-Determination-a
 
 The subscript $jj$ in ${\left[ \hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
+## Caveat of t-test on parameter estimator
 
+We can 
 
 
