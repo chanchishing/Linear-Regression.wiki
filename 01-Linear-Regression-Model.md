@@ -1,6 +1,6 @@
-## The Linear Regression Model
+# The Linear Regression Model
 
-### Set up
+## Set up
 
 To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
 
@@ -93,7 +93,7 @@ $$
 \end{alignat*}
 $$
 
-### Least Square
+## Least Square
 
 Since $\vec{\epsilon}=\vec{y}- X\vec{\beta}$, the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
 
