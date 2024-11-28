@@ -48,7 +48,7 @@ we can get $\hat{\sigma^2}$ from [RSS](../wiki/02-Coefficient-of-Determination-a
 
 The subscript $jj$ in ${\left[ \hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
-## Caveat of t-test on parameter estimator
+### Caveat of t-test on parameter estimator
 
 Running t-test for each of the $\beta$ in the regression model can be troublesome.  Note $\alpha$ of a hypothesis is the probability of committing Type 1 error.  The probability of committing 1 of more type I error of coducting $n$ test on $n$ parameter is:
 
@@ -57,6 +57,8 @@ $$
 && P(\text{Commit 1 or more Type 1 error for n parameter}) &= 1 - P(\text{Commit no Type I error for n parameter}) && \\
 &&  &= 1 - P(\text{Commit no Type I error for a parameter})^n && \text{Error of each parameter are independent}\\
 &&  &= 1 - (1-\alpha)^n && \text{Probabiliy of commit Type I error is } \alpha\\
+&&  &= 1 - (1-0.05)^10 && \text{For example, } \alpha=0.05 n=10\\
+&&  &= 0.4 && \text{There is 40\% chance that a least 1 of the 10 t-test is incorrect}
 \end{alignat*}
 $$
 
