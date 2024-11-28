@@ -85,3 +85,11 @@ $$
 && H_1:\text{The simpler model, $\omega$, IS NOT sufficient to explain the variability of $Y$} &  && \\
 \end{alignat*}
 $$
+
+It is found that the RSS of $\Omega$ and $\omega$ follow the F-Distribution in the follow manner:
+
+$$
+\begin{alignat*}{4}
+&&\cfrac {} {\frac{RSS_\Omega} {(n-(p+1))}}  &\sim F(p-q,~n-(p+1)) && \\
+\end{alignat*}
+$$
