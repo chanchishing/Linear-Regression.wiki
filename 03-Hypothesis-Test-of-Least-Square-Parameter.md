@@ -1,6 +1,6 @@
-## The Linear Regression Model
+# The Linear Regression Model
 
-### Sample Distribution of Least Square Estimator
+## Sample Distribution of Least Square Estimator
 
 We can view the Least Square Estimator as a random variable $\hat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
 
@@ -13,7 +13,9 @@ $$
 
 Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimension (p+1)x(p+1), where the diagonal element of the matrix is the variance of $\beta_i$ and the upper/lower triangle elements are the covariance between different $\beta$'s.  
 
-### (t-test) Hypothesis test of Least Square parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
+## t-test on Regression Parameter 
+
+### Hypothesis test of parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
 
 With the Sample Distribution of Least Square Estimator we can construct hypothesis test on whether $\beta_j$ value is equal to $0$ or not. If there is no significant evidence that $\beta_j$ is not zero, it may be worthwhile to consider removing the corresponding $x_j$ predictor variable from the model.
 
