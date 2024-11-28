@@ -73,7 +73,7 @@ Let $\Omega$ be the "Full" model will all the $p$ numbers of predictors; And $\o
 $$
 \begin{alignat*}{4}
 && \Omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_{i,2} + \cdots + \beta_px_{i,p}  && \\
-&& \omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_(i,2} + \cdots + \beta_qx_{i,q}  &&; q \lt p \\
+&& \omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_{i,2} + \cdots + \beta_qx_{i,q}  &&; q \lt p \\
 \end{alignat*}
 $$ 
 
@@ -81,6 +81,7 @@ Set up the null and alternative hypothesis as:
 
 $$
 \begin{alignat*}{4}
-&& H_0:\omega is sufficient to explain the variability of Y  &vs ~~H_1:\omega is Not sufficient to explain the variability Y && \\
+&& H_0:\text{The simpler model, $\omega$, IS sufficient to explain the variability of $Y$}  &vs && \\
+&& H_1:\text{The simpler model, $\omega$, IS NOT sufficient to explain the variability of $Y$} &  && \\
 \end{alignat*}
 $$
