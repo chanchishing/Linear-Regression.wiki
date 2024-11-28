@@ -72,7 +72,7 @@ Let $\Omega$ be the "Full" model will all the $p$ numbers of predictors; And $\o
 
 $$
 \begin{alignat*}{4}
-&& \Omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_{i,2} + \cdots + \beta_px_{i,p}  && \\
+&& \Omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_{i,2} + \cdots \cdots + \beta_px_{i,p}  && \\
 && \omega : Y_i  &= \beta_{0} + \beta_1x_{i,1} + \beta_1x_{i,2} + \cdots + \beta_qx_{i,q}  &&; q \lt p \\
 \end{alignat*}
 $$ 
@@ -93,3 +93,5 @@ $$
 &&\frac {\frac{RSS_\omega-RSS_\Omega}{(p-q)}} {\frac{RSS_\Omega} {(n-(p+1))}}  &\sim F(p-q,~n-(p+1)) && \\
 \end{alignat*}
 $$
+
+If the F-test statistics is greater than certain critical value of significant level of $\alpha$ of $F-distribtion_{p-q,~n-(p+1)}$, we reject $H_0$ in flavour of we need to look for a model more complicated than $\omega$ to explain the variability of $Y$.  
