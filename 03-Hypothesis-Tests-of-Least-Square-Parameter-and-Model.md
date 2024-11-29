@@ -98,9 +98,7 @@ If the F-test statistics is greater than certain critical value of significant l
 
 The intuition of the F-test is, if the F-test statistics is small, it means there is not much difference between the $RSS_\omega$ and $RSS_\Omega$, which means the more complex "Full" model does not decrease the RSS (does not explain more of the variability) much even it has more predictors; in that case the simpler model $\omega$ is preferred over the more complex model $\Omega$. 
 
-## Confidence Interval
-
-### Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{y_j}$
+## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{y_j}$
 
 $$
 \begin{alignat*}{4}
