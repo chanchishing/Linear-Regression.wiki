@@ -100,7 +100,7 @@ The intuition of the F-test is, if the F-test statistics is small, it means ther
 
 ## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{\vec{y}}$
 
-- Two-tailed confidence interval of each element $\hat{\beta_j}$ of $\hat{\vec{y}}$ is:
+- Two-tailed confidence interval of each element $\hat{\beta_j}$ of $\hat{\vec{\beta}}$ is:
 
 $$
 \begin{alignat*}{4}
@@ -112,7 +112,7 @@ $$
 
 $$
 \begin{alignat*}{4}
-&&  &\vec{y} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{y}=\vec{x^\*}\hat{\beta}$} \\
+&&  &\vec{y} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{y}=\vec{x^\*}\hat{\vec{\beta}}$} \\
 \end{alignat*}
 $$
  
