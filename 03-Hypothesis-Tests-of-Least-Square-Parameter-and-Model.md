@@ -104,7 +104,7 @@ The intuition of the F-test is, if the F-test statistics is small, it means ther
 
 $$
 \begin{alignat*}{4}
-&&\text{Confidence interval of $\hat{\beta_j}$}  &=\hat{\beta_j} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} && j=0,\cdots, p\\
+&&\text{Confidence interval of each $\hat{\beta_j}$}  &=\hat{\beta_j} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} && \text{where $j=0,1,\cdots,p$}\\
 \end{alignat*}
 $$
    
