@@ -98,11 +98,19 @@ If the F-test statistics is greater than certain critical value of significant l
 
 The intuition of the F-test is, if the F-test statistics is small, it means there is not much difference between the $RSS_\omega$ and $RSS_\Omega$, which means the more complex "Full" model does not decrease the RSS (does not explain more of the variability) much even it has more predictors; in that case the simpler model $\omega$ is preferred over the more complex model $\Omega$. 
 
-## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{y_j}$
+## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{\vec{y}}$
 
 $$
 \begin{alignat*}{4}
 &&\text{Two-tailed confidence interval of each $\hat{\beta_j}$}  &=\hat{\beta_j} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} && \text{where $j=0,1,\cdots,p$}\\
 \end{alignat*}
 $$
-   
+
+Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to predict the response vector $\hat{\vec{y}}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed confidence interval of $\hat{\vec{y}}$ is
+
+$$
+\begin{alignat*}{4}
+&&  &\hat{\vec{y}} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \\
+\end{alignat*}
+$$
+ 
