@@ -110,7 +110,7 @@ Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$
 
 $$
 \begin{alignat*}{4}
-&&  &\hat{\vec{y}} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \\
+&&  &\hat{\vec{y}} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{\vec{y}}=\vec{x^\*}\hat{\beta_j}$} \\
 \end{alignat*}
 $$
  
