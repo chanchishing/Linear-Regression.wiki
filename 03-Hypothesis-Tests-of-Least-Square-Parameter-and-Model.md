@@ -94,4 +94,6 @@ $$
 \end{alignat*}
 $$
 
-If the F-test statistics is greater than certain critical value of significant level of $\alpha$ of $F-distribtion_{p-q,~n-(p+1)}$, we reject $H_0$ in flavour of we need to look for a model more complicated than $\omega$ to explain the variability of $Y$.  
+If the F-test statistics is greater than certain critical value of significant level of $\alpha$ of $F-distribtion_{p-q,~n-(p+1)}$, we reject $H_0$ in flavour of we need to look for a model more complicated than $\omega$ to explain the variability of $Y$.
+
+The intuition of the F-test is, if the F-test statistics is small, it means there is not much difference between the $RSS_\omega$ and $RSS_\Omega$, which means the more complex "Full" model does not decrease the RSS (does not explain more of the variability) much even it has more predictors; in that case the simpler model $\omega$ is preferred over the more complex model $\Omega$.   
