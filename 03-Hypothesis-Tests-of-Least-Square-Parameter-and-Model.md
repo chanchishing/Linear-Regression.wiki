@@ -122,10 +122,10 @@ $$
 
 _**Prediction interval for the mean of the response**_
 
-- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to find the **predicted** response $\hat{y}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed _prediction interval for the mean of the response_$\hat{y}$ is:
+- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ not used in **fitting/training of the model** to find the **predicted** response $\hat{y^\*}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed _prediction interval for the mean of the response_$\hat{y}$ is:
 
 $$
 \begin{alignat*}{4}
-&&  &\vec{y^*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2} \left[\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T +1 \right]}}} && \text{where $\hat{y^*}=\vec{x^\*}\hat{\vec{\beta}}$} \\
+&&  &\vec{y^\*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{y^\*}=\vec{x^\*}\hat{\vec{\beta}}$} \\
 \end{alignat*}
-$$ 
+$$
