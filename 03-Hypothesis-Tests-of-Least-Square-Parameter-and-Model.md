@@ -126,6 +126,6 @@ _**Prediction interval for the mean of the response**_
 
 $$
 \begin{alignat*}{4}
-&&  &\vec{y^\*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{y^\*}=\vec{x^\*}\hat{\vec{\beta}}$} \\
+&&  &\vec{y^\*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2} \left[\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T + 1 \right]}}} && \text{where $\hat{y^\*}=\vec{x^\*}\hat{\vec{\beta}}$} \\
 \end{alignat*}
 $$
