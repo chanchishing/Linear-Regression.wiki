@@ -100,6 +100,8 @@ The intuition of the F-test is, if the F-test statistics is small, it means ther
 
 ## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{\vec{y}}$
 
+_**Confidence interval of parameter estimator**_
+
 - Two-tailed confidence interval of each element $\hat{\beta_j}$ of $\hat{\vec{\beta}}$ is:
 
 $$
@@ -108,7 +110,9 @@ $$
 \end{alignat*}
 $$
 
-- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to find the predicted response $\hat{y}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed confidence interval of $\hat{y}$ is:
+_**Confidence interval for the mean of the response**_
+
+- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to find the predicted response $\hat{y}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed _confidence interval for the mean of the response_$\hat{y}$ is:
 
 $$
 \begin{alignat*}{4}
