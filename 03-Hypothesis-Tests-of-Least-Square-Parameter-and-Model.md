@@ -122,7 +122,7 @@ $$
 
 _**Prediction interval for the mean of the response**_
 
-- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ not used in **fitting/training of the model** to find the **predicted** response $\hat{y^\*}$ using the fitted model parameter $\hat{\vec{\beta}}$ taking into account of the **increased variability** of an individual data point does not always occurred at the mean, the two-tailed _prediction interval for the mean of the response_$\hat{y^\*}$ is:
+- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ not used in **fitting/training of the model** to find the **predicted** response $\hat{y^\*}$ using the fitted model parameter $\hat{\vec{\beta}}$ taking into account of the **increased variability** of the (new) an individual data point observation does not always occurred at the mean, the two-tailed _prediction interval for the mean of the response_$\hat{y^\*}$ is:
 
 
 $$
