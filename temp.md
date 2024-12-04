@@ -6,4 +6,4 @@
 
 
 
-[[https://github.com/chanchishing/Linear-Regression/blob/main/FittedvsObservedValuesPlot.png|alt=octocat]]
+[[https://github.com/chanchishing/Linear-Regression.git/blob/main/FittedvsObservedValuesPlot.png|alt=octocat]]
