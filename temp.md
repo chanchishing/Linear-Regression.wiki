@@ -1,4 +1,4 @@
 
 
 
-![Fitted Versus Observed Value Plot](https://github.com/chanchishing/Linear-Regression/blob/main/FittedvsObservedValuesPlot.png)
+![Fitted Versus Observed Value Plot](https://github.com/chanchishing/Linear-Regression/main/FittedvsObservedValuesPlot.png)
