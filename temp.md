@@ -6,10 +6,10 @@
 
 
 
-[[https://github.com/chanchishing/Linear-Regression.git/blob/main/FittedvsObservedValuesPlot.png|alt=A]]
+[[https://github.com/chanchishing/Linear-Regression.git/blob/main/FittedvsObservedValuesPlot.png]]
 
-[[https://github.com/chanchishing/Linear-Regression/blob/main/FittedvsObservedValuesPlot.png|alt=B]]
+[[https://github.com/chanchishing/Linear-Regression/blob/main/FittedvsObservedValuesPlot.png]]
 
-[[https://github.com/chanchishing/Linear-Regression/blob/FittedvsObservedValuesPlot.png|alt=C]]
+[[https://github.com/chanchishing/Linear-Regression/blob/FittedvsObservedValuesPlot.png]]
 
-[[https://github.com/chanchishing/Linear-Regression.git/blob/FittedvsObservedValuesPlot.png|alt=D]]
+[[https://github.com/chanchishing/Linear-Regression.git/blob/FittedvsObservedValuesPlot.png]]
