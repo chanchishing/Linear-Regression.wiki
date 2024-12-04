@@ -13,3 +13,7 @@
 [[https://github.com/chanchishing/Linear-Regression/blob/FittedvsObservedValuesPlot.png]]
 
 [[https://github.com/chanchishing/Linear-Regression.git/blob/FittedvsObservedValuesPlot.png]]
+
+[[https://github.com/chanchishing/Linear-Regression/FittedvsObservedValuesPlot.png]]
+
+[[https://github.com/chanchishing/Linear-Regression.git/FittedvsObservedValuesPlot.png]]
