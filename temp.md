@@ -1,3 +1,3 @@
 [[https://github.com/chanchishing/Linear-Regression/blob/main/FittedvsObservedValuesPlot.png]]
 
-![tst](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png widt=100)
+![tst](https://gyazo.com/eb5c5741b6a9a16c692170a41a49c858.png | width=100)
