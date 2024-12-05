@@ -9,3 +9,7 @@
 
 ### Residual Vs Index Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsIndexPlot.png"  width="700" />
+
+
+### Successive Residual Plot.png
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
