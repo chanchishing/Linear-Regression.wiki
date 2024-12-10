@@ -1,4 +1,4 @@
-##Detection of non-linearity in data
+## Detection of non-linearity in data
 
 ### Fitted Vs Observed Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/FittedvsObservedValuesPlot.png"  width="700" />
