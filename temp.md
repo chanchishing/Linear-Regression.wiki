@@ -3,7 +3,7 @@
 ### Fitted Vs Observed Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/FittedvsObservedValuesPlot.png"  width="700" />
 
-If linearity is followed, the fitted and observed value will approx. equal and scatter around straight line of fitted value=observed value in the fitted and observed value plot as show on the left above vs the right diagram that the fitted and observed value does not follow a general pattern of a straight line.  
+If linearity is followed, the fitted and observed value will approx. equal and will scatter around a straight line of fitted value=observed value in the fitted and observed value plot as show on the left above.  The right diagram that the fitted and observed value does not follow a general pattern of a straight line of fitted value=observed value.  
 
 ### Residual Vs Predicted Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsPredictedValuePlot.png"  width="700" />
