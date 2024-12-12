@@ -35,4 +35,4 @@ $$
 \end{alignat*}
 $$
 
-So if $\rho=0$, adjacent error term is not correlated and its just randomness.
+So if $\rho=0$, adjacent error term is not correlated and its just iid normal randomness.
