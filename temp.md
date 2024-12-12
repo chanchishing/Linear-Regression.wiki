@@ -27,10 +27,10 @@ The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against th
 
 ### Durbin-Watson test
 
-Let's assume the error term of a data point is $\epsilon_i$ and it is related to the error of the previous error term in the follow way.
+Let's assume the error term of a data point is $\epsilon_i$ and it is related the previous error term $\epsilon_{i-1}$in the follow way.  And the strength of the relation is governed by the value of $\rho$ plus some normal randomness, so we have:
 
 $$
 \begin{alignat*}{4}
-&& \epsilon_i &= \rho \epsilon_{i-1} + \gamma && \gamma \sim N(0,\tau^2)\\
+&& \epsilon_i &= \rho \epsilon_{i-1} + \gamma && \gamma ~ \overset{\text{iid}}{\sim} ~ N(0,\tau^2)\\
 \end{alignat*}
 $$
