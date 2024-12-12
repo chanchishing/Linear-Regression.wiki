@@ -22,3 +22,5 @@ Detect ordering of data that reveal a correlation structure (spatially or tempor
 
 ### Successive Residual Plot.png
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
+
+The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against the next residual behind it ($\hat{\epsilon_i+1}$).  The example above shows that ($\hat{\epsilon_i}$) and ($\hat{\epsilon_i+1}$) are positively correlated, therefore violating the independence assumption.
