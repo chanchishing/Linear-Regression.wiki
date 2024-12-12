@@ -29,3 +29,8 @@ The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against th
 
 Let's assume
 
+$$
+\begin{alignat*}{4}
+&& \epsilon_i &= \rho \epsilon_{i-1} + \gamma && \gamma \sim N(0,\tau^2)\\
+\end{alignat*}
+$$
