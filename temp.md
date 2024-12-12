@@ -44,7 +44,7 @@ $$
 \end{alignat*}
 $$
 
-It can be shown that the test statistics (Durbin-Watson Statistics denoted by $d$) of the above test is between value of 2 and 4.  When $d$ is close to 2, we have no evidence that successive error term is correlated. 
+It can be shown that the test statistics (Durbin-Watson Statistics denoted by $d$) of the above test is between value of 0 and 4; And when $d$ is close to 2, we have no evidence that successive error term is correlated. 
 
 $$
 \begin{alignat*}{4}
