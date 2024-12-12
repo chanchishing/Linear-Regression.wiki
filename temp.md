@@ -18,7 +18,7 @@ Special attention needed the to be pay on below methods, these method could only
 ### Residual Vs Index Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsIndexPlot.png"  width="700" />
 
-Detect ordering of data that reveal a correlation structure (spatially or temporally)
+Detect ordering of data that reveal a correlation structure (spatially or temporally) by plotting the residual against the index/time (ordering) of data.    For example the above plot show some periodic structure (increase then decrease and then increase again) of the residual as we move along the index/time of data point.
 
 ### Successive Residual Plot.png
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
