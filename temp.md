@@ -27,7 +27,7 @@ The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against th
 
 ### Durbin-Watson test
 
-Let's assume
+Let's assume the error term of a data point is $\epsilon_i$ and it is related to the error of the previous error term in the follow way.
 
 $$
 \begin{alignat*}{4}
