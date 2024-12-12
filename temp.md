@@ -13,12 +13,12 @@ If linearity is followed, the mean of the residue predicted value will be zero t
 
 ## Violation of Independence Assumption
 
-Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent data point and therefore depending on the ordering of data, in real situation the correlation may not be on adjacent index (e.g. the data point are parodically correlated)
+Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent data point and therefore depending on the ordering of data, in real situation the correlation may not be on adjacent index. 
 
 ### Residual Vs Index Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsIndexPlot.png"  width="700" />
 
-Detect ordering of data that reveal a correlation structure (spatially or temporally) by plotting the residual against the index/time (ordering) of data.    For example the above plot show some periodic structure (increase then decrease and then increase again) of the residual as we move along the index/time of data point.  This indicates a violation of the assumption the independence assumption.
+Detect ordering of data that reveal a correlation structure (spatially or temporally) by plotting the residual against the index/time (ordering) of data.    For example the above plot show some periodic structure (as illustrated in the right plot the residual increase then decrease periodically) of the residual as we move along the index/time of data point.  This indicates a violation of the assumption the independence assumption.
 
 ### Successive Residual Plot.png
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
