@@ -34,3 +34,5 @@ $$
 && \epsilon_i &= \rho \epsilon_{i-1} + \gamma && \gamma ~ \overset{\text{iid}}{\sim} ~ N(0,\tau^2)\\
 \end{alignat*}
 $$
+
+So if $\rho=0$, adjacent error term is not correlated and its just randomness.
