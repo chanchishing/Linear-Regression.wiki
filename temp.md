@@ -57,7 +57,7 @@ $$
 
 ### Generalised Least Squares
 
-If we know the correlation strucute of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $Sigma$ here is not the summation operation).
+If we know the correlation strucute of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $\Sigma$ here is not the summation operation).
 
 $$
 \begin{alignat*}{4}
