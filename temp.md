@@ -1,4 +1,4 @@
-## Detection of non-linearity in data
+## Violation of Linearity Assumption
 
 ### Fitted Vs Observed Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/FittedvsObservedValuesPlot.png"  width="700" />
@@ -11,9 +11,14 @@ If linearity is followed, the fitted and observed value will approx. equal and w
 If linearity is followed, the mean of the residue predicted value will be zero therefore the Residual Vs Predicted Value Plot will scatter evenly above and below zero for all different predicted values as the left chart above.  The right chart is based on a data set not following linearity indicates that some regions (predicted value smaller than 0 and greater than 2) the residual is above zero and some region (0 < predicted value < 2)is below zero. 
 
 
+## Violation of Independence Assumption
+
+Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent data point and therefore depending on the ordering of data, in real situation the correlation may not be on adjacent index (e.g. the data point are parodically correlated)
+
 ### Residual Vs Index Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsIndexPlot.png"  width="700" />
 
+Detect ordering of data that reveal a correlation structure (spatially or temporally)
 
 ### Successive Residual Plot.png
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
