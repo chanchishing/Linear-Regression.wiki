@@ -13,7 +13,7 @@ If linearity is followed, the mean of the residue predicted value will be zero t
 
 ## Violation of Independence Assumption
 
-Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent data point and therefore depending on the ordering of data, in real situation the correlation may not be on adjacent index. 
+Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent (neighboring) data point and therefore is dependent on the ordering of data, in real situation the correlation may not be on adjacent index. 
 
 ### Residual Vs Index Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsIndexPlot.png"  width="700" />
@@ -24,3 +24,8 @@ Detect ordering of data that reveal a correlation structure (spatially or tempor
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/SuccessiveResidualPlot.png"  width="700" />
 
 The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against the next residual behind it ($\hat{\epsilon_i+1}$).  The example above shows that ($\hat{\epsilon_i}$) and ($\hat{\epsilon_i+1}$) are positively correlated, therefore violating the independence assumption.
+
+### Durbin-Watson test
+
+Let's assume
+
