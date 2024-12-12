@@ -49,7 +49,7 @@ It can be shown that the test statistics (Durbin-Watson Statistics denoted by $d
 $$
 \begin{alignat*}{4}
 && d &= \frac {\sum_{i=2}^{n} (\epsilon_i-\epsilon_{i-1})^2} {\sum_{i}^{n} (\epsilon_i)^2} &&  \\
-&&   &= 2(1-\hat{\rho}) &&\hat{\rho} \text{ is the estimate of correlation between sucessive residual}  \\
+&&   &= 2(1-\hat{\rho}) &&\hat{\rho} \text{ is the estimate of correlation between successive residual}  \\
 \end{alignat*}
 $$
 
