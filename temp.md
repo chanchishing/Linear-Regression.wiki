@@ -27,7 +27,7 @@ The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against th
 
 ### Durbin-Watson test
 
-Let's assume the error term of a data point is $\epsilon_i$ and it is related the previous error term $\epsilon_{i-1}$in the follow way.  And the strength of the relation is governed by the value of $\rho$ plus some normal randomness, so we have:
+Let's assume the error term of a data point is $\epsilon_i$ and it is related the previous error term $\epsilon_{i-1}$in the follow way.  And the strength of the relation is governed by the value of $\rho$ (which is the correlation between successive residual) plus some normal randomness, so we have:
 
 $$
 \begin{alignat*}{4}
@@ -40,15 +40,16 @@ So if $\rho=0$, adjacent error term is not correlated and its just iid normal ra
 $$
 \begin{alignat*}{4}
 && H_0: \rho=0 & \text{Null hypothesis that there is no successive dependence} && vs \\
-&& H_1: \rho \ne 0 &\text{Alternate hypothesis tbhat there is successive dependence} && \\
+&& H_1: \rho \ne 0 &\text{Alternate hypothesis that there is successive dependence} && \\
 \end{alignat*}
 $$
 
-It can be shown that the test statistics (denoted by $d$) of the above test is 
+It can be shown that the test statistics (Durbin-Watson Statistics denoted by $d$) of the above test is between value of 2 and 4.  When $d$ is close to 2, we have no evidence that successive error term is correlated. 
 
 $$
 \begin{alignat*}{4}
 && d &= \frac {\sum_{i=2}^{n} (\epsilon_i-\epsilon_{i-1})^2} {\sum_{i}^{n} (\epsilon_i)^2} &&  \\
+&&   &= 2(1-\hat{\rho}) &&\hat{\rho} \text{ is the estimate of correlation between sucessive residual}  \\
 \end{alignat*}
 $$
 
