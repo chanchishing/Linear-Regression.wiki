@@ -57,43 +57,15 @@ $$
 
 ### Generalised Least Squares
 
-If we know the correlation strucute of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $\Sigma$ here is not the summation operation).
-
-$$
-  \begin{alignat*}{5}
-        ~~~~\vec{y}          &=& ~~~~~~~~~~~~~~~~~~~~~~~~~ X                  & ~~~~~ \vec{\beta} & + & ~~~~~ \vec{\epsilon} &\\
-        \begin{pmatrix}
-           y_{1} \\
-           y_{2} \\
-           \vdots \\
-           y_{n}
-         \end{pmatrix} &=& \begin{pmatrix} 
-                           1 ~~~ x_{1,1} ~~~ x_{1,2} ~~ \cdots ~~~ x_{1,p} \\
-                           1 ~~~ x_{2,1} ~~~ x_{2,2} ~~ \cdots ~~~ x_{2,p}\\
-                           ~ \vdots  ~~~ \vdots  ~~ \vdots ~~ \ddots ~~~ \vdots \\
-                           1 ~~~ x_{n,1} ~~~ x_{n,2} ~~ \cdots ~~~ x_{n,p}\\ 
-                           \end{pmatrix}    & \begin{pmatrix}
-                                                  \beta_{0} \\
-                                                  \beta_{1} \\
-                                                  \vdots \\
-                                                  \beta_{p}
-                                               \end{pmatrix} & + &  \begin{pmatrix}
-                                                                       \epsilon_{0} \\
-                                                                       \epsilon_{1} \\
-                                                                       \vdots \\
-                                                                       \epsilon_{p}
-                                                                     \end{pmatrix} & \\
-  \end{alignat*}
-$$
-
+If we know the correlation strucute of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $\Sigma$ here is not the summation operation), where the diagonal  elements $\sigma^2_n$ are the variance of the error term of the n-th error term and the off-diagonal elements $\sigma_{i,j}$ are the covariance between i-th and j-th error term.
 
 $$
 \begin{alignat*}{4}
 && \Sigma &=  \begin{pmatrix} 
-                           1 ~~~ x_{1,1} ~~~ x_{1,2} ~~ \cdots ~~~ x_{1,p} \\
-                           1 ~~~ x_{2,1} ~~~ x_{2,2} ~~ \cdots ~~~ x_{2,p}\\
-                           ~ \vdots  ~~~ \vdots  ~~ \vdots ~~ \ddots ~~~ \vdots \\
-                           1 ~~~ x_{n,1} ~~~ x_{n,2} ~~ \cdots ~~~ x_{n,p}\\ 
+                           \sigma^2_{1} ~~~ \sigma_{1,2} ~~ \cdots ~~~ \sigma_{1,n} \\
+                           \sigma_{2,1} ~~~ \sigma^2_{2} ~~ \cdots ~~~ \sigma_{2,n}\\
+                                          ~~~ \vdots  ~~ \vdots ~~ \ddots ~~~ \vdots \\
+                           \sigma_{n,1} ~~~ \sigma_{n,2} ~~ \cdots ~~~ \sigma^2_{n}\\ 
                            \end{pmatrix} &&  \\
 \end{alignat*}
 $$
