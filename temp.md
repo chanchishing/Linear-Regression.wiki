@@ -35,4 +35,20 @@ $$
 \end{alignat*}
 $$
 
-So if $\rho=0$, adjacent error term is not correlated and its just iid normal randomness.
+So if $\rho=0$, adjacent error term is not correlated and its just iid normal randomness. We could set up hypothesis test as follow
+
+$$
+\begin{alignat*}{4}
+&& H_0: \rho=0 & \text{Null hypothesis that there is no successive dependence} && vs \\
+&& H_1: \rho \ne 0 &\text{Alternate hypothesis tbhat there is successive dependence} && \\
+\end{alignat*}
+$$
+
+It can be shown that the test statistics (denoted by $d$) of the above test is 
+
+$$
+\begin{alignat*}{4}
+&& d &= \frac {\sum_{i=2}^{n} (\epsilon_i-\epsilon_{i-1})^2} {\sum_{i}^{n} (\epsilon_i)^2} &&  \\
+\end{alignat*}
+$$
+
