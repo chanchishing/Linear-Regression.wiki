@@ -57,7 +57,7 @@ $$
 
 ### Generalised Least Squares
 
-If we know the correlation strucute of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $\Sigma$ here is not the summation operation), where the diagonal  elements $\sigma^2_n$ are the variance of the error term of the n-th error term and the off-diagonal elements $\sigma_{i,j}$ are the covariance between i-th and j-th error term.
+If we know the correlation structure of the error term we could extend the Least Square method to Generalized Least Square Method to the the regression.  Suppose $\Sigma$ is a matrix of correlation terms (Note $\Sigma$ here is not the summation operation), where the diagonal  elements $\sigma^2_n$ are the variance of the error term of the n-th error term and the off-diagonal elements $\sigma_{i,j}$ are the covariance between i-th and j-th error term.
 
 $$
 \begin{alignat*}{4}
