@@ -70,3 +70,5 @@ $$
 \end{alignat*}
 $$
 
+The parameter estimators, $\vec{\beta}$ is given by:
+
