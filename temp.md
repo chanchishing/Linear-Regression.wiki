@@ -70,5 +70,10 @@ $$
 \end{alignat*}
 $$
 
-The parameter estimators, $\vec{\beta}$ is given by:
+It can be shown that the parameter estimators, $\vec{\beta_{GLS}}$ is as follow:
 
+$$
+\begin{alignat*}{4}
+&& \hat{\vec{\beta_{GLS}}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+\end{alignat*}
+$$
