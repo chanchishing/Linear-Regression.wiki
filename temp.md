@@ -95,3 +95,13 @@ $$
 && Var(\vec{\epsilon}) &= \sigma^2 I_n &&\text{Or express in vector/matrix form where $I_n$ is the (nxn) identify matrix}\\ 
 \\end{alignat*}
 $$
+
+It is known that if we use the residual $e$ as the estimator of the error terms $\hat{\epsilon}$ the variance of the error term estimator (residual) is: 
+
+$$
+\begin{alignat*}{4}
+&& Var(\hat{\vec{\epsilon}}) &= Cov(\vec{e},\vec{e})  && \text{Variance of a random variable is the covariance by itself}\\
+&&                           &= Cov([I-H]\vec{y},[I-H]\vec{y})  && \vec{e}=[I-H]\vec\{y} \text{, where $H$ is the hat matrix}\\
+&&                           &= [I-H]Cov(\vec{y},\vec{y})[I-H]^T  && \text{$[I-H]$ is a constant matrix, so can be pulled out, squared then times the covariance}\\
+\\end{alignat*}
+$$
