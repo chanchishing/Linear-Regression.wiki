@@ -82,3 +82,16 @@ $$
 ### Time Series/Spatial Statistics
 
 The Generalised Least Method assume all the entry in the covariance matrix $\Sigma$ is known, often time this is not the case.  Although we could estimate the values inside matrix $\Sigma$, the dimension of $\Sigma$ is the square of no. of data points in the data set, estimating each element in the matrix likely makes we have more parameters to estimate than the no. of data points.  In Time Series/Spatial Statistics there are methods/assumption we could make some of the terms in $\Sigma$ be zero making the estimation of $\vec{\beta}$ more feasible.
+
+
+### Violation of Constant Variance Assumption
+
+In least square, we assumed the variance of the response measurements (or equivalently the error of each measurements) are of constant variance. i,e.
+
+$$
+\begin{alignat*}{4}
+&& Var(y_i)         &= \sigma^2  && \text{for $i=1..n$}\\
+&& Var(\epsilon_i)  &= \sigma^2  &&\\
+&& Var(\vec{\epsilon}) &= \sigma^2 I_n &&\text{Or express in vector/matrix form where $I_n$ is the (nxn) identify matrix}\\ 
+\\end{alignat*}
+$$
