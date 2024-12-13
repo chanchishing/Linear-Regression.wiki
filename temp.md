@@ -74,6 +74,7 @@ It can be shown that the parameter estimators, $\vec{\beta_{GLS}}$ is as follow:
 
 $$
 \begin{alignat*}{4}
-&& \hat{\vec{\beta_{GLS}}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+&& \hat{\vec{\beta_{GLS}}}  &= (X^T\Sigma^{-1}X)^{-1}X^T\Sigma_{-1}\vec{y}  &&\text{Generalized Least Square assuming covariance, $\Sigma$, of error terms are known}\\
+&& \hat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Least Square assuming error terms are independent}\\
 \end{alignat*}
 $$
