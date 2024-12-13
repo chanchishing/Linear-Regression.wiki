@@ -81,4 +81,4 @@ $$
 
 ### Time Series/Spatial Statistics
 
-The Generalised Least Method assume all the entry in the covariance matrix $\Sigma$ is known, often time this is not the case and could estimate the values.  However, even the values in the matrix can be estimated, dimension of $\Sigma$ is the square of no. of data points in the data set, estimate each element in the matrix likely makes we have more parameters to estimate than the no. of data points.  In Time Series/Spatial Statiscis there are methods/assumption we could make some of the terms in $\Sigma$ be zero making the estimation of $\vec{\beta}$ more feasible.
+The Generalised Least Method assume all the entry in the covariance matrix $\Sigma$ is known, often time this is not the case.  Although we could estimate the values inside matrix $\Sigma$, the dimension of $\Sigma$ is the square of no. of data points in the data set, estimating each element in the matrix likely makes we have more parameters to estimate than the no. of data points.  In Time Series/Spatial Statistics there are methods/assumption we could make some of the terms in $\Sigma$ be zero making the estimation of $\vec{\beta}$ more feasible.
