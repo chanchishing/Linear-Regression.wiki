@@ -103,6 +103,7 @@ $$
 && Var(\hat{\vec{\epsilon}}) &= Cov(\vec{e},\vec{e})  && \text{Variance of a random variable is the covariance by itself}\\
 &&                           &= Cov([I-H]\vec{y},[I-H]\vec{y})  && \vec{e}=[I-H]\vec\{y} \text{, where $H$ is the hat matrix}\\
 &&                           &= [I-H]Cov(\vec{y},\vec{y})[I-H]^T  && \text{$[I-H]$ is a constant matrix, so can be pulled out, squared then times the covariance}\\
+&&                           &= [I-H]Cov(\vec{y},\vec{y})[I-H]^T  && \text{note for scaler multiple of covarance $Cov(aX,bY)$ we have $abCov(X,Y)}\\
 &&                           &= [I-H]Var(\vec{y})[I-H]^T  && \\
 &&                           &= [I-H]\sigma^2I[I-H]^T  &&\text{assume the variance of response is constant $\sigma^2$} \\
 &&                           &= [I-H]\sigma^2[I-H]^T  && \\
