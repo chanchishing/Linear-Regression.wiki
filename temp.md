@@ -124,6 +124,7 @@ For the right plot above, there is a general increase in variability of residual
 ### Residual vs Potential Predictor Plot
 
 In general, if there is some non-random pattern in the Residual vs Potential Predictor Plot, it indicates that it may be worthwhile adding the predictor to the model.  In essence, you can think of the residuals on the y axis as a "new response," if a plot of the "new response" against a potential predictor shows a non-random pattern, it indicates that the predictor explains some of the remaining variability in the new (adjusted) response.
+
 [Reference: Residual vs Potential Predictor Plot](https://online.stat.psu.edu/stat462/node/118/)
 
 ## Solution to Fix Violation of Constant Variance
