@@ -113,4 +113,12 @@ $$
 \end{alignat*}
 $$
 
+The above show that the residual variance will not be the same even the variance of the error term is constant.  However it can be shown that the difference of residual variance will be small if the variance of error term is constant, therefore the difference of residual variance can give some insight to tell whether the variance of error term is a constant or not.
 
+### Residual vs Fitted Plot
+
+The left plot above shows the residual vary about the same amount for difference values of fitted values (constant spread of variability throughout different values of fitted values, except for some outliers), we could say the left set of data does not violate the constant variance assumption.
+
+For the right plot above, there is a general increase in variability of residual as the fitted values increase (trumpet out to the right), therefore we could conclude that the variance of residual/error term is not constant.
+
+### Residual vs potential predictor  plot
