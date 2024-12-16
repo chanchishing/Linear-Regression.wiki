@@ -84,7 +84,7 @@ $$
 The Generalised Least Method assume all the entry in the covariance matrix $\Sigma$ is known, often time this is not the case.  Although we could estimate the values inside matrix $\Sigma$, the dimension of $\Sigma$ is the square of no. of data points in the data set, estimating each element in the matrix likely makes we have more parameters to estimate than the no. of data points.  In Time Series/Spatial Statistics there are methods/assumption we could make some of the terms in $\Sigma$ be zero making the estimation of $\vec{\beta}$ more feasible.
 
 
-### Violation of Constant Variance Assumption
+## Violation of Constant Variance Assumption
 
 In least square, we assumed the variance of the response measurements (or equivalently the error of each measurements) are of constant variance. i,e.
 
@@ -122,3 +122,10 @@ The left plot above shows the residual vary about the same amount for difference
 For the right plot above, there is a general increase in variability of residual as the fitted values increase (trumpet out to the right), therefore we could conclude that the variance of residual/error term is not constant.
 
 ### Residual vs potential predictor  plot
+
+
+## Solution to Fix Violation of Constant Variance
+
+### Transformation of the response
+
+### Weighted/Generalized Least Squares
