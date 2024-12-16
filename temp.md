@@ -117,6 +117,8 @@ The above show that the residual variance will not be the same even the variance
 
 ### Residual vs Fitted Plot
 
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/.png"  width="700" />
+
 The left plot above shows the residual vary about the same amount for difference values of fitted values (constant spread of variability throughout different values of fitted values, except for some outliers), we could say the left set of data does not violate the constant variance assumption.
 
 For the right plot above, there is a general increase in variability of residual as the fitted values increase (trumpet out to the right), therefore we could conclude that the variance of residual/error term is not constant.
