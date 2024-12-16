@@ -121,11 +121,15 @@ The left plot above shows the residual vary about the same amount for difference
 
 For the right plot above, there is a general increase in variability of residual as the fitted values increase (trumpet out to the right), therefore we could conclude that the variance of residual/error term is not constant.
 
-### Residual vs potential predictor  plot
+### Residual vs potential predictor plot
 
 
 ## Solution to Fix Violation of Constant Variance
 
 ### Transformation of the response
 
+Sometimes a square-root or log transformation may help to stabilize the response/error variance. In addition if we think a predictor is left out of the model, we could include the predictor to stabilize the variance.
+
 ### Weighted/Generalized Least Squares
+
+If we know the variance of error terms we could put the variance into the diagonal of $\Sigma$ co-variance matrix of Generalized Least Square discussed above to find the parameters of the predictors.  The R language lm() function provided a weight parameter to do weighted least square regression.   
