@@ -152,6 +152,8 @@ QQ plot compare the quantile of residual against the quantile of the normal dist
 
 ### Residual vs fitted plot
 
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualVsFittedValuePlot(ViolatoinOfNormality).png"  width="700" />
+
 If normality is meet we will see random scatter of residual equal to zero and won't too many outliner and should tapering-off above and below zero. 
 
 ### Shapior-Wilk test for normality
