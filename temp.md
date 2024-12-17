@@ -170,4 +170,4 @@ Sometimes a square-root or log transformation may help make thins look more norm
 
 ### Generalized linear models (GLMs)
 
-Changing the regression model from (standard) Linear Regression model  to Generalized linear models (GLMs), which allow different distribution in the response in doing statistical inference.
+Changing the regression model from (standard) Linear Regression model  to Generalized linear models (GLMs), which allows different distribution in the response in doing statistical inference.
