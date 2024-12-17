@@ -154,8 +154,8 @@ If normality is meet we will see random scatter of residual equal to zero and wo
 
 ### Shapior-Wilk test for normality
 
-The null hypothesis of Shapior-Wil test of normality is the data is come form a normal distribution vs the alternate that the data is no come from a normal distribution.
+The null hypothesis of Shapior-Wilk test of normality is the data(residual) is come form a normal distribution vs the alternate that the data(residual) is not come from a normal distribution.  if the p-value of the test is small, we have evidence that the data is not coming from a normal distribution.  One thing to note Shapior-Wilk test is sensitive to large data set.  Shapio-wilk test is easy to give a small p-value even if there is just a slight normality violation in a large data set.   The R language provided a convenient function to do Shapio-wilk test which will return the p-value of the test.
 
 ```R
-shapior.text()
+shapior.test()
 ```
