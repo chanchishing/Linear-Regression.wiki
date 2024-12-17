@@ -155,3 +155,7 @@ If normality is meet we will see random scatter of residual equal to zero and wo
 ### Shapior-Wilk test for normality
 
 The null hypothesis of Shapior-Wil test of normality is the data is come form a normal distribution vs the alternate that the data is no come from a normal distribution.
+
+```R
+shapior.text()
+```
