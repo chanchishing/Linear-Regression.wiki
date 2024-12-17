@@ -161,3 +161,13 @@ The R language provided a convenient function to do Shapio-wilk test which will 
 ```R
 shapior.test()
 ```
+
+## Solution to Fix Violation of Normality Assumption
+
+### Transformation
+
+Sometimes a square-root or log transformation may help make thins look more normal.
+
+### Generalized linear models (GLMs)
+
+Changing the regression model from (standard) Linear Regression model  to Generalized linear models (GLMs), which allow different distribution in the response in doing statistical inference.
