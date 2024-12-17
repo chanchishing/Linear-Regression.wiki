@@ -1,4 +1,4 @@
-## Violation of Linearity Assumption
+## 1. Violation of Linearity Assumption
 
 ### Fitted Vs Observed Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/FittedvsObservedValuesPlot.png"  width="700" />
@@ -11,7 +11,7 @@ If linearity is followed, the fitted and observed value will approx. equal and w
 If linearity is followed, the mean of the residue predicted value will be zero therefore the Residual Vs Predicted Value Plot will scatter evenly above and below zero for all different predicted values as the left chart above.  The right chart is based on a data set not following linearity indicates that some regions (predicted value smaller than 0 and greater than 2) the residual is above zero and some region (0 < predicted value < 2)is below zero. 
 
 
-## Violation of Independence Assumption
+## 2. Violation of Independence Assumption
 
 Special attention needed the to be pay on below methods, these method could only detect correlation of of adjacent (neighboring) data point and therefore is dependent on the ordering of data, in real situation the correlation may not be on adjacent index. 
 
@@ -84,7 +84,7 @@ $$
 The Generalised Least Method assume all the entry in the covariance matrix $\Sigma$ is known, often time this is not the case.  Although we could estimate the values inside matrix $\Sigma$, the dimension of $\Sigma$ is the square of no. of data points in the data set, estimating each element in the matrix likely makes we have more parameters to estimate than the no. of data points.  In Time Series/Spatial Statistics there are methods/assumption we could make some of the terms in $\Sigma$ be zero making the estimation of $\vec{\beta}$ more feasible.
 
 
-## Violation of Constant Variance Assumption
+## 3. Violation of Constant Variance Assumption
 
 In least square, we assumed the variance of the response measurements (or equivalently the error of each measurements) are of constant variance. i,e.
 
@@ -138,3 +138,20 @@ Sometimes a square-root or log transformation may help to stabilize the response
 ### Weighted/Generalized Least Squares
 
 If we know the variance of error terms we could put the variance into the diagonal of $\Sigma$ co-variance matrix of Generalized Least Square discussed above to find the parameters of the predictors.  The R language lm() function provided a weight parameter to do weighted least square regression.   
+
+
+## 4. Violation of Normality Assumption
+
+We assume normality in hypothesize test and calculation of confidence interval (do  statistical inference) on Linear Regression, slight deviation from Normality is OK but if we have large deviation, statistical inference made on the model will be inaccurate.
+
+### QQ Plot
+
+QQ plot compare the quantile of residual against the quantile of the normal distribution. So if normality assumption is meet, the QQ plot will be approximately a straight line 
+
+### Residual vs fitted plot
+
+If normality is meet we will see random scatter of residual equal to zero and won't too many outliner and should tapering-off above and below zero. 
+
+### Shapior-Wilk test for normality
+
+The null hypothesis of Shapior-Wil test of normality is the data is come form a normal distribution vs the alternate that the data is no come from a normal distribution.
