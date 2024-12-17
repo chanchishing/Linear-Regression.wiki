@@ -146,6 +146,8 @@ We assume normality in hypothesize test and calculation of confidence interval (
 
 ### QQ Plot
 
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/QQ.png"  width="700" />
+
 QQ plot compare the quantile of residual against the quantile of the normal distribution. So if normality assumption is meet, the QQ plot will be approximately a straight line 
 
 ### Residual vs fitted plot
