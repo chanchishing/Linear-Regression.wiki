@@ -146,13 +146,13 @@ We assume normality in hypothesize test and calculation of confidence interval (
 
 ### QQ Plot
 
-<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/QQ.png"  width="700" />
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/QQ.png"  width="750" />
 
 QQ plot compare the quantile of residual against the quantile of the normal distribution. So if normality assumption is meet, the QQ plot will be approximately a straight line 
 
 ### Residual vs fitted plot
 
-<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualVsFittedValuePlot(ViolatoinOfNormality).png"  width="700" />
+<img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualVsFittedValuePlot(ViolatoinOfNormality).png"  width="750" />
 
 If normality is meet we will see random scatter of residual equal to zero and won't too many outliner and should tapering-off above and below zero. 
 
