@@ -45,5 +45,6 @@ The selected models sometimes smaller than the optimal model for prediction.
 Given all these shortfalls, these methods are often used due to it is easy to use.
 
 
-### Criterion-based methods: AIC, BIC, adjusted $R^2$
+## Criterion-based methods: AIC, BIC, adjusted $R^2$
 
+###Akaike information criterion (AIC)
