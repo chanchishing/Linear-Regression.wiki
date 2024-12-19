@@ -7,7 +7,7 @@ To decide what predictors to be include in the linear regression model to avoid 
 * Criterion-based methods: AIC, BIC, adjusted $R^2$
 
 ### Testing based methods
-Testing based methods based on [hypothesis test (t-test,F-test of linear regression)](adfasdf)
+Testing based methods based on [hypothesis test (t-test,F-test of linear regression)](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model)
 
 
 Testing based methods are not great methods as these method does not actually balance between overfit and underfit.  However they are often used due to it is simple to use
