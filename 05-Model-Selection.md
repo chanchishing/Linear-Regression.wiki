@@ -13,10 +13,36 @@ Testing based methods based on [hypothesis test (t-test,F-test of linear regress
 
 1. Start with the full model, and remove the predictor with the hightest t-test p-value greater than $\alpha_0$.
 
-2. Refit the model with the remaining predictors and repeat until all predictors are significant (less than $\alpha_0$).
+2. Refit the model with the remaining predictors and repeat step 1 until all predictors are significant (less than $\alpha_0$).
 
-Testing based methods are not great methods as these method does not actually balance between overfit and underfit.  However they are often used due to it is simple to use
 
+**b. Forward Selection**
+
+1. Start with all possible simple linear regression models. 
+
+2. Pick the one that is best (e.g. the model that the newly added predictor has the lowest t-test p-value and the overall F-test p-value of the model is below $\alpha_0$)
+
+3. Repeat step 1-2 by adding a new predictor to the picked model until the newly added predictor's t-test p-value is greater than $\alpha_0$
+
+**c. Bi-directional Stepewise Regression**
+
+In stepwise regression, at each stage we allow for any variable to be added or removed (sort of like the combination of forward selection and backward combination).  There are different variations on how this addition/removal of predictor may be done.
+
+In R, we cause ```update()``` function to carry out these procedure to add/remove predictors to a fitted liner regression model
+
+**Shortfalls of Testing Based Methods**
+
+Testing based methods are not great methods as these method does not actually balance between overfit and underfit.  
+
+Testing based methods does not necessarily give the "optimal" model in any mathematical/statistical sense as not all the permutations and combinations of predictors are explored;  
+
+These methods also overstate the importance of remaining predictors;
+
+These methods and are not directly related to the prediction or explanation
+
+The selected models sometimes smaller than the optimal model for prediction.
+
+Given all these shortfalls, these methods are often used due to it is easy to use.
 
 
 ### Criterion-based methods: AIC, BIC, adjusted $R^2$
