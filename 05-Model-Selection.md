@@ -1,1 +1,18 @@
-a
+## Model Selection
+
+To decide what predictors to be include in the linear regression model to avoid underfit (too simple) and overfit (too complex), which in both cases undermines the predictive and explanatory power of the model.  There are two major categories of method of model selection:
+
+* Testing based methods(F-test,t-test): backward elimination, forward selection and stepwise regression
+
+* Criterion-based methods: AIC, BIC, adjusted $R^2$
+
+### Testing based methods
+Testing based methods based on [hypothesis test (t-test,F-test of linear regression)](adfasdf)
+
+
+Testing based methods are not great methods as these method does not actually balance between overfit and underfit.  However they are often used due to it is simple to use
+
+
+
+* Criterion-based methods: AIC, BIC, adjusted $R^2$
+
