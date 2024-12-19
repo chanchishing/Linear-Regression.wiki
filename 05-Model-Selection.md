@@ -47,4 +47,4 @@ Given all these shortfalls, these methods are often used due to it is easy to us
 
 ## Criterion-based methods: AIC, BIC, adjusted $R^2$
 
-###Akaike information criterion (AIC)
+### Akaike information criterion (AIC)
