@@ -54,7 +54,7 @@ To find $f(x_{true})$, we come up with  $n$ different models, $g_n(x)'s$ to mode
 It is just to say that each of these $g_n()$ will have different parameter set.  Such as $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$.  And the best module, would be the $g_n(x)$ that is closet to $f(x)$.  (The $g_n(x)$ has the minimal distance to $f(x)$ is the best model.) 
 
 
-### Akaike information criterion (AIC)
+### Akaike Information Criterion (AIC)
 
 It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow ($D_{KL}$ namely the Kullback-Leibler distance)
 
@@ -87,3 +87,14 @@ $$
 \end{alignat*}
 $$
 
+The Akaike Information Criterion (AIC) of a model $g$ is based on the above and defined as
+ 
+$$
+\begin{alignat*}{4}
+&& AIC(g(x;\widehat{\beta)}) &= 2(p+1) - 2log(L(\widehat{\beta})) && \\
+\end{alignat*}
+$$
+
+In general we are looking for model that the AIC value is low.  Since AIC will become large when the no. of parameter increase ($p$ become large) and decrease when the goodness of fit improve(larger likelihood $log(L(\widehat{\beta}))$ ).   
+
+Note the AIC does not assume what model that $g$ is based on, it is applicable to Linear Regression Model, Generalized Linear Model, non-Linear Models.  
