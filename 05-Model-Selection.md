@@ -47,11 +47,11 @@ Given all these shortfalls, these methods are often used due to it is easy to us
 
 ## Criterion-based methods: AIC, BIC, adjusted $R^2$
 
-Assume there is a true relationship function $f(x)$ of the response and $x$ represent the true set of predictor that predicts the response.
+Assume the universal true relationship function $f(x_{true})$ of the response and $x_{true}$ represent the universal true set of predictor that predicts the response.
 
-And we have different model functions, $g_n(?)$,
+To find $f(x_{true})$, we come up with  $n$ different models ($1..n$), $g_n(x)'s$ to model the behavior of as close to $f(x_{true})$as possible.  The parameter space of each the $g_n()'s$ can be different as we don't know the real true elements of the universal true set, $x$ of $f(x)$.
 
-Such that each of these $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$ using different input parameter set $x,x^*,x^\uparrow,x^!$ are of different combination set elements.  The best module would be the $g_n()$ that is closet to $f(x)$ 
+Such that each of these $g_n()$ will have different  parameter set.  Such as $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$.  The best module would be the $g_n()$ that is closet to $f(x)$ 
  
 
 ### Akaike information criterion (AIC)
