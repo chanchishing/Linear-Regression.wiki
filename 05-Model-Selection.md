@@ -58,3 +58,8 @@ It is just to say that each of these $g_n()$ will have different parameter set. 
 
 It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow ($D_{KL}$ namely the Kullback-Leibler distance)
 
+$$
+\begin{alignat*}{4}
+&& D+{KL} &= \integral  &&\\
+\end{alignat}
+$$
