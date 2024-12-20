@@ -61,7 +61,7 @@ It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow (
 $$
 \begin{alignat*}{4}
 && D_{KL}(f,g) &=  \int f(x)~log(\dfrac{f(x)} {g(x;\beta)})~dx  &&\text{where $g$ is parametrized by $\beta$}\\
-&&             &=  \int f(x)~log(f(x))~dx - \int f(x){g(x;\beta)})~dx  &&\\
+&&             &=  \int f(x)~log(f(x))~dx - \int f(x)log({g(x;\beta)})~dx  &&\\
 \end{alignat*}
 $$
 
@@ -69,6 +69,6 @@ We cannot calculate $D_{KL}$ directly as we do not know $f(x)$ and $\beta$, in o
 
 $$
 \begin{alignat*}{4}
-&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x){g(x;\widehat{\beta)}})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
+&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x)log({g(x;\widehat{\beta)}})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
 \end{alignat*}
 $$
