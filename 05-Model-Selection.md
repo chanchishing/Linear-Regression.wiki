@@ -80,9 +80,10 @@ It can be shown that the second integral term of the $D_{KL}(f,g)$ can be estima
 $$
 \begin{alignat*}{4}
 && -\int f(x)~log({g(x;\widehat{\beta)}})~dx &\approx - log(L(\widehat{\beta})) + (p+1) + C && \\
-&&  & \text{where $L(\widehat{\beta})$ is the likelihood function of $g$ evaluated at the value of the estimator $\widehat{\beta}$} && \\
-&&  & \text{\quad\quad\quad $p$ is the number of predictors in the model $g$} && \\
-&&  & \text{\quad\quad\quad $C$ is a constant independent of $g$, which can also be dropped with the same reason of ignoring the first term of $D_{KL}(f,g)$} && \\
+&& & \text{where $L(\widehat{\beta})$ is the likelihood function of $g$ evaluated at the value of the estimator $\widehat{\beta}$} && \\
+&& & \text{\quad\quad\quad $p$ is the number of predictors in the model $g$} && \\
+&& & \text{\quad\quad\quad $C$ is a constant independent of $g$, which can also} && \\
+&& & \text{\quad\quad\quad\quad be dropped with the same reason of ignoring the first term of $D_{KL}(f,g)$} && \\
 \end{alignat*}
 $$
 
