@@ -51,10 +51,10 @@ Assume the universal true relationship function $f(x_{true})$ of the response an
 
 To find $f(x_{true})$, we come up with  $n$ different models, $g_n(x)'s$ to model the behavior of as close to $f(x_{true})$as possible.  The parameter space of each the $g_n()'s$ can be different as we don't know the real true elements of the universal true set, $x{true}$ of $f(x_{true})$.
 
-It is just to say that each of these $g_n()$ will have different parameter set.  Such as $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$.  And the best module, would be the $g_n(x)$ that is closet to $f(x)$.  (The $g_n(x)$ has the minimal distance to  f(x)$ is the best  model.) 
+It is just to say that each of these $g_n()$ will have different parameter set.  Such as $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$.  And the best module, would be the $g_n(x)$ that is closet to $f(x)$.  (The $g_n(x)$ has the minimal distance to $f(x)$ is the best model.) 
 
 
 ### Akaike information criterion (AIC)
 
-It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow ($D_{KL}$ named as Killback-Leibler distance)
+It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow ($D_{KL}$ namely the Kullback-Leibler distance)
 
