@@ -61,5 +61,31 @@ It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow (
 $$
 \begin{alignat*}{4}
 && D+{KL} &= \integral  &&\\
-\end{alignat}
+\end{alignat*}
+$$
+
+$$
+\begin{alignat*}{4}
+&&A+B&= B+A &&\text{addition is commutative}\\
+\\
+&&A(B+C)&= AB+AC &&\text{multiplication is distributive}\\
+\\
+&&A(BC)&= (AB)C &&\text{multiplication is associative}\\
+\\
+&&AB &\ne BA &&\text{multiplication is NOT commutative,} \\
+&& & &&\text{except for special case that A or B is } \mathbb{I} \text{ or } \mathbb{0} \\
+\\
+&&(A^T)^T &= A && \\
+\\
+&&(AB)^T &= B^TA^T && \\
+\\
+\\
+&&AA^{-1} &= \mathbb{I} && \\
+\\
+&&(A^{-1})^{-1} &= A && \\
+\\
+&&(AB)^{-1} &= B^{-1}A^{-1} && \\
+\\
+&&(A^{T})^{-1} &= (A^{-1})^T && \\
+\end{alignat*}
 $$
