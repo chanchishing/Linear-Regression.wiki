@@ -69,6 +69,17 @@ We cannot calculate $D_{KL}$ directly as we do not know $f(x)$ and $\beta$, in o
 
 $$
 \begin{alignat*}{4}
-&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x)log({g(x;\widehat{\beta)}})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
+&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x)~log({g(x;\widehat{\beta)}})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
 \end{alignat*}
 $$
+
+Note the we want to find the $g()$ among all the $g_n()$ that has the smallest the distance from $f(x)$ and the first term above does not depend on $g()$, so we can just pick the $g()$ that has the largest value and ignore the first term.
+
+It can be shown that the second term of the $D_{KL}(f,g)$ can be estimated by the following equation 
+
+$$
+\begin{alignat*}{4}
+&&  & - logL(\widehat{\beta}) + (p+1) + C && \text{where }\\
+\end{alignat*}
+$$
+
