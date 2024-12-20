@@ -64,4 +64,4 @@ $$
 \end{alignat*}
 $$
 
-We cannot calculate $D_{KL}$ directly as we do not know $f(x)$ and $\beta$, we have to estimate them.
+We cannot calculate $D_{KL}$ directly as we do not know $f(x)$ and $\beta$, we have to estimate these two unknowns.
