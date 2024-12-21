@@ -102,9 +102,9 @@ The above AIC derivation does not assume what model that $g$ is based on, it is 
 $$
 \begin{alignat*}{4}
 && -2log(L(\widehat{\beta})) &= [n+n~log(2\pi)] + n~log(\frac {RSS} {n}) && \\
-&& &\text{note the term $[n+n~log(2\pi)]$ is independent of $g()$, it is a constant if we use the same dataset to fit into different $g()$'s,} && \\
-&& &\text{different $g()$'s, therefore the term $[n+n~log(2\pi)]$ can be ignored, if we just want to use AIC}  && \\
-&& &\text{as a metrics to compare distance of $g()'s$ to $f(x)$} && \\
+&& &\text{note the term $[n+n~log(2\pi)]$ is independent of $g()$, it is a constant if we use the same dataset to fit into} && \\
+&& &\text{different $g()$'s, therefore the term $[n+n~log(2\pi)]$ can be ignored, if we just want to use AIC as a metrics}  && \\
+&& &\text{to compare distance of $g()'s$ to $f(x)$} && \\
 \end{alignat*}
 $$
  
