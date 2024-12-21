@@ -97,4 +97,11 @@ $$
 
 In general we are looking for model that the AIC value is low.  Since AIC will become large when the no. of parameter increase ($p$ become large) and decrease when the goodness of fit improve(larger likelihood $log(L(\widehat{\beta}))$ ).   
 
-Note the AIC does not assume what model that $g$ is based on, it is applicable to Linear Regression Model, Generalized Linear Model, non-Linear Models.  
+Note the AIC does not assume what model that $g$ is based on, it is applicable to Linear Regression Model, Generalized Linear Model, non-Linear Models.  For the AIC **specific to Least Square model**, it can be shown that the second term of the AIC is as below using the MLE of $\beta$ and $\sigma^2$:
+
+$$
+\begin{alignat*}{4}
+&& -2log(L(\widehat{\beta})) &= n+n~log(2\pi) + n~log(\frac {RSS} {n}) && \\
+\end{alignat*}
+$$
+ 
