@@ -107,4 +107,11 @@ $$
 && &\text{to compare distance of $g()'s$ to $f(x)$} && \\
 \end{alignat*}
 $$
- 
+
+Therefore the AIC of a Linear Regression model can be reduced to:
+
+$$
+\begin{alignat*}{4}
+&& AIC_{linear\ regression}(g(x;\widehat{\beta)}) &= 2(p+1) + n~log(\frac {RSS} {n})  && \\
+\end{alignat*}
+$$ 
