@@ -113,5 +113,7 @@ Therefore the AIC of a Linear Regression model can be reduced to:
 $$
 \begin{alignat*}{4}
 && AIC_{linear\ regression}(g(x;\widehat{\beta)}) &= 2(p+1) + n~log(\frac {RSS} {n})  && \\
+&&  &\text{A small RSS means the model can explain more of the variability of the data, so if we add an additional parameter} \\
+&&  &\text{to a model and the RSS decrease to a extend that reduce the AIC it is worth to add the additional parameter.}&& \\
 \end{alignat*}
 $$ 
