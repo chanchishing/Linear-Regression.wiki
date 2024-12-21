@@ -101,7 +101,8 @@ Note the AIC does not assume what model that $g$ is based on, it is applicable t
 
 $$
 \begin{alignat*}{4}
-&& -2log(L(\widehat{\beta})) &= n+n~log(2\pi) + n~log(\frac {RSS} {n}) && \\
+&& -2log(L(\widehat{\beta})) &= [n+n~log(2\pi)] + n~log(\frac {RSS} {n}) && \\
+&& & \text{note the term $[n+n~log(2\pi)]$ is a constant if we fit different $g()'s$ wtih the same dataset} && \\
 \end{alignat*}
 $$
  
