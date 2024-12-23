@@ -2,7 +2,7 @@
 
 ## Set up
 
-To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
+To find $\vec{\beta}$ so that $X \vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
 
 $$
 \begin{alignat*}{4}
