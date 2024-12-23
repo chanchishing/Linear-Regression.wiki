@@ -135,6 +135,8 @@ $$
 \\
 && f(\vec{y};\vec{\beta}) &= \prod_i^n \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_y))  && \text{joint pdf of $y_i$}\\
 &&  &=  (\sqrt{2\pi\sigma^2})^{-\frac{n} {2}}~exp(-\frac{1}{2\sigma^2} \sum_i^n (y_i-\mu_y))  && \\
+\\
+\cdots
 \end{alignat*}
 $$
 
