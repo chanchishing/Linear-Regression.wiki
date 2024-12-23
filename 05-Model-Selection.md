@@ -121,7 +121,7 @@ $$
 
 ### Bayesian Information Criterion (BIC)
 
-Bayesian statisticians derive a different metrics to measure model performance with different set of parameters based on the Bayes theorem (using prior believes).  And the method is named as Bayesian Information Criterion.  It can be shown that the BIC will select the best $g(x)$ if it is among the $g_n()$ under consideration.
+Bayesian statisticians derive a different metrics to measure model performance of model with different set of parameters using on the Bayes theorem (using prior believes).  And the method is named as Bayesian Information Criterion.  It can be shown that the BIC will select the best $g(x)$ if it is among the $g_n()$ under consideration.
 
 $$
 \begin{alignat*}{4}
