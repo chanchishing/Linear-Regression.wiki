@@ -2,7 +2,7 @@
 
 ## Set up
 
-To find $\vec{\beta}$ so that $X \vec{\beta}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
+To find $\vec{\beta}$ so that $X \vec{\beta^{\ }}$ as as close to $\vec{y}$ as possible for a linear relationship defined by:
 
 $$
 \begin{alignat*}{4}
@@ -95,7 +95,7 @@ $$
 
 ## Least Square
 
-Since $\vec{\epsilon}=\vec{y} - X~\vec{\beta}$ , the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
+Since $\vec{\epsilon^{\ }}=\vec{y^{\ }} - X~\vec{\beta^{\ }}$ , the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
 
 $$
 \begin{alignat*}{4}
