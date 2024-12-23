@@ -130,8 +130,8 @@ Assuming $\epsilon_i~\overset{\text{iid}}{\sim}~N(0,\sigma^2)$, the least square
 
 $$
 \begin{alignat*}{4}
-&& f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{marginal pdf of a $y_i$}\\
-&&  &  && \text{and also note $\mu_i=\beta_0+\beta_1x_i+\cdots+\beta_px_p$}\\
+&& f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_y))  && \text{marginal pdf of a $y_i$}\\
+&&  &  && \text{and also note $\mu_y=\beta_0+\beta_1x_i+\cdots+\beta_px_p$}\\
 \\
 && f(\vec{y};\vec{\beta}) &= \prod_i^n \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{joint pdf of $y_i$}\\
 &&  &=  (\sqrt{2\pi\sigma^2})^{-\frac{n} {2}}~exp(-\frac{1}{2\sigma^2} \sum_i^n (y_i-\mu_i))  && \\
