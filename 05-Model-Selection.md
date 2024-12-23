@@ -121,7 +121,7 @@ $$
 
 ### Bayesian Information Criterion (BIC)
 
-Bayesian statisticians derive a different metrics to measure model performance of model with different set of parameters using on the Bayes theorem (using prior believes).  And the method is named as Bayesian Information Criterion.  It can be shown that the BIC will select the best $g(x)$ if it is among the $g_n()$ under consideration.
+Bayesian statisticians derive a different metrics to measure model performance of model with different set of parameters using on the Bayes theorem (using prior believes).  And the method is named as Bayesian Information Criterion.  It can be shown that the BIC will have a probability of 1 to chose the true model, $f(x)$, if it is among the $g_n()$ under consideration when $n\to\infty$ .
 
 $$
 \begin{alignat*}{4}
@@ -129,4 +129,4 @@ $$
 \end{alignat*}
 $$ 
 
-Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  The BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$)
+Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  The BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$).
