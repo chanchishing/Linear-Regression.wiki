@@ -122,7 +122,18 @@ $$
 
 The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\widehat{\vec{\beta}}$.  Non-identifiability occurs when some of predictors are collinearity related or a predictor is a scaler multiple of another predictor.
 
+### The least square solution is also MLE of $\beta$
+
 In the case the Linear Regression assumptions are met and the solution of $\widehat{\vec{\beta}}$ exists.  The **Gauss-Markov Theorem** proves $\widehat{\vec{\beta}}$ is the estimator with the lowest variance among all the unbiased estimators of $\vec{\beta}$.
+
+Assuming $\epsilon_i~\overset{\text{iid}}{\sim}~N(0,\sigma^2)$, the least square estimator, $\widehat{\vec{\beta}}$, is also the Maximum Likelihood Estimator:
+
+$$
+\begin{alignat*}{4}
+&& f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{marginal pdf}\\
+\end{alignat*}
+$$
+
 
 ### Hat Matrix and Projection
 Hat matrix, $H$, of Linear Regression is defined as
