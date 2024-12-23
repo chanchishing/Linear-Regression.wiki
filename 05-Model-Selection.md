@@ -69,7 +69,7 @@ We cannot calculate $D_{KL}$ directly as we do not know $f(x)$ and $\beta$, in o
 
 $$
 \begin{alignat*}{4}
-&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x)~log({g(x;\widehat{\beta)}})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
+&& D_{KL}(f,g) &=  \int f(x)~log(f(x))~dx - \int f(x)~log({g(x;\widehat{\beta})})~dx && \text{plug in estimator of $\beta$, $\widehat{\beta}$, as $\beta$}\\
 \end{alignat*}
 $$
 
@@ -79,7 +79,7 @@ It can be shown that the second integral term of the $D_{KL}(f,g)$ can be estima
 
 $$
 \begin{alignat*}{4}
-&& -\int f(x)~log({g(x;\widehat{\beta)}})~dx &\approx - log(L(\widehat{\beta})) + (p+1) + C && \\
+&& -\int f(x)~log({g(x;\widehat{\beta})})~dx &\approx - log(L(\widehat{\beta})) + (p+1) + C && \\
 && & \text{where $L(\widehat{\beta})$ is the likelihood function of $g$ evaluated at the value of the estimator $\widehat{\beta}$} && \\
 && & \text{\quad\quad\quad $p$ is the number of predictors in the model $g$} && \\
 && & \text{\quad\quad\quad $C$ is a constant independent of $g$, which can also} && \\
@@ -91,7 +91,7 @@ The Akaike Information Criterion (AIC) of a model $g$ is based on the above and 
  
 $$
 \begin{alignat*}{4}
-&& AIC(g(x;\widehat{\beta)}) &= 2(p+1) - 2log(L(\widehat{\beta})) && \\
+&& AIC(g(x;\widehat{\beta})) &= 2(p+1) - 2log(L(\widehat{\beta})) && \\
 \end{alignat*}
 $$
 
@@ -112,7 +112,7 @@ Therefore the AIC of a Linear Regression model can be reduced to:
 
 $$
 \begin{alignat*}{4}
-&& AIC(g(x;\widehat{\beta))}_{linear\ regression} &= 2(p+1) + n~log(\frac {RSS} {n})  && \\
+&& AIC(g(x;\widehat{\beta}))_{linear\ regression} &= 2(p+1) + n~log(\frac {RSS} {n})  && \\
 &&  &\text{A small RSS means the model can explain more of the variability of the data, so if we add an additional} \\
 &&  &\text{parameter to a model and the RSS decrease to a extend that reduce the AIC it is worth to add the}&& \\
 &&  &\text{additional parameter.}&& \\
@@ -126,7 +126,7 @@ Bayesian statisticians derive a different metrics to measure model performance o
 
 $$
 \begin{alignat*}{4}
-&& BIC(g(x;\widehat{\beta))} &= log(n)(p+1) - 2~logL(\widehat\{\beta})  && \\
+&& BIC(g(x;\widehat{\beta})) &= log(n)(p+1) - 2~logL(\widehat\{\beta})  && \\
 \end{alignat*}
 $$ 
 
