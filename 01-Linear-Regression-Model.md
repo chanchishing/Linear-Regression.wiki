@@ -95,7 +95,7 @@ $$
 
 ## Least Square
 
-Since $\vec{\epsilon}=\vec{y}- X\vec{\beta}$, the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
+Since $\vec{\epsilon}=\vec{y} - X~\vec{\beta}$ , the **S**um of the **S**quared **E**rrors (**SSR**) is be defined as:
 
 $$
 \begin{alignat*}{4}
@@ -121,6 +121,8 @@ $$
 $$
 
 The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\widehat{\vec{\beta}}$.  Non-identifiability occurs when some of predictors are collinearity related or a predictor is a scaler multiple of another predictor.
+
+In the case the Linear Regression assumptions are met and the solution of $\widehat{\vec{\beta}}$ exists.  The **Gauss-Markov Theorem** proves $\widehat{\vec{\beta}}$ is the estimator with the lowest variance among all the unbiased estimators of $\vec{\beta}$.
 
 ### Hat Matrix and Projection
 Hat matrix, $H$, of Linear Regression is defined as
