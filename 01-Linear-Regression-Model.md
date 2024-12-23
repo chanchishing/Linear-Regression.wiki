@@ -103,7 +103,7 @@ $$
 \end{alignat*}
 $$
 
-To find $\vec{\beta}$ so that $X\vec{\beta}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that minimize the sum of the squared error:
+To find $\vec{\beta}$ so that $X\vec{\beta^{\ }}$ as as close to $\vec{y}$ as possible means we are looking for $\vec{\beta}$ that minimize the sum of the squared error:
 
 $$
 \begin{alignat*}{4}
