@@ -115,12 +115,12 @@ Differentiating the SSR formula above with respect to $\vec{\beta}$ and setting 
 
 $$
 \begin{alignat*}{4}
-&& X^TX\hat{\vec{\beta}}  &= X^T\vec{y}  && \text{Normal Equation}\\
-&& \hat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
+&& X^TX\widehat{\vec{\beta}}  &= X^T\vec{y}  && \text{Normal Equation}\\
+&& \widehat{\vec{\beta}}  &= (X^TX)^{-1}X^T\vec{y}  &&\text{Assume inverse of }X^TX\text{ exist}\\
 \end{alignat*}
 $$
 
-The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\hat{\vec{beta}}$.  Non-identifiability occurs when some of predictors are collinearity related or a predictor is a scaler multiple of another predictor.
+The case that the inverse of $(X^TX)$ does not exist is referred as **non-identifiability** in Linear Regression and we won't have a solution for $\widehat{\vec{beta}}$.  Non-identifiability occurs when some of predictors are collinearity related or a predictor is a scaler multiple of another predictor.
 
 ### Hat Matrix and Projection
 Hat matrix, $H$, of Linear Regression is defined as
@@ -130,17 +130,17 @@ $$
 H = X(X^TX)^{-1}X^{T}
 $$
 
-From the Least Square set-up formula above, note after getting $\hat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\hat{\vec{y}}$:
+From the Least Square set-up formula above, note after getting $\widehat{\vec{\beta}}$, we can use it to find the predicted value of $\vec{y}$, $\widehat{\vec{y}}$:
  
 $$
 \begin{alignat*}{4}
-&& \hat{\vec{y}}  &= X\hat{\vec{\beta}}      &&\because~ \vec{y} = X\vec{\beta}\\
-&&                &= X~(X^TX)^{-1}X^T\vec{y} &&\because~ \hat{\vec{\beta}} = (X^TX)^{-1}X^T\vec{y}\\
+&& \widehat{\vec{y}}  &= X\widehat{\vec{\beta}}      &&\because~ \vec{y} = X\vec{\beta}\\
+&&                &= X~(X^TX)^{-1}X^T\vec{y} &&\because~ \widehat{\vec{\beta}} = (X^TX)^{-1}X^T\vec{y}\\
 &&                &= H\vec{y}                &&\because~ \text{definition of Hat matrix}\\
 \end{alignat*}
 $$
 
-The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\hat{\vec{y}}$ spaning in the column space of X. 
+The Hat matrix, $H$, can be thought as the project matrix projecting observation $\vec{y}$ to the column space of X and the resulting projection  is $\widehat{\vec{y}}$ spaning in the column space of X. 
 
 Since $H$ is also a project matrix, it is idempotent. i.e. H=HH, (A vector projection does not change if it is projected again using the same projection matrix, as it is already projected.)
   
