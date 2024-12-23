@@ -125,6 +125,6 @@ Bayesian statisticians derive a different metrics to measure model performance o
 
 $$
 \begin{alignat*}{4}
-&& BIC(g(x;\widehat{\beta))}_{linear\ regression} &= (p+1)log(n) - 2~logL(\beta)  && \\
+&& BIC(g(x;\widehat{\beta))} &= (p+1)log(n) - 2~logL(\beta)  && \\
 \end{alignat*}
 $$ 
