@@ -125,6 +125,8 @@ Bayesian statisticians derive a different metrics to measure model performance o
 
 $$
 \begin{alignat*}{4}
-&& BIC(g(x;\widehat{\beta))} &= (p+1)log(n) - 2~logL(\widehat\{\beta})  && \\
+&& BIC(g(x;\widehat{\beta))} &= log(n)(p+1) - 2~logL(\widehat\{\beta})  && \\
 \end{alignat*}
 $$ 
+
+Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  The BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$)
