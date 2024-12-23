@@ -117,3 +117,14 @@ $$
 &&  &\text{to a model and the RSS decrease to a extend that reduce the AIC it is worth to add the additional parameter.}&& \\
 \end{alignat*}
 $$ 
+
+
+### Bayesian Information Criterion (BIC)
+
+Bayesian statisticians derive a different metrics to measure model performance with different set of parameters based on the Bayes theorem (using prior believes).  And the method is named as Bayesian Information Criterion.  It can be shown that the BIC will select the best $g(x)$ if it is among the $g_n()$ under consideration.
+
+$$
+\begin{alignat*}{4}
+&& BIC(g(x;\widehat{\beta))}_{linear\ regression} &= (p+1)log(n) - 2~logL(\beta)  && \\
+\end{alignat*}
+$$ 
