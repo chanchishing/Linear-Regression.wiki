@@ -134,6 +134,7 @@ $$
 \begin{alignat*}{4}
 && y_i &= \beta_0+\beta_1x_i+\cdots+\beta_px_p + \epsilon_i && \\
 && \epsilon_i &= y_i - (\beta_0+\beta_1x_i+\cdots+\beta_px_p) && \\
+&& \epsilon_i~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow y_i~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \\
 \end{alignat*}
 $$
 
