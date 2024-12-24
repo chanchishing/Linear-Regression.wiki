@@ -141,12 +141,13 @@ $$
 
 $$
 \begin{alignat*}{4}
-&& f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{marginal pdf of a $y_i$}\\
+&& f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i)^2)  && \text{marginal pdf of a $y_i$}\\
 &&  &  && \text{and also note $\mu_i=\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p$}\\
 \\
-&& f(\vec{y};\vec{\beta}) &= \prod_i^n \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{joint pdf of $y_i$}\\
-&&  &=  (\sqrt{2\pi\sigma^2})^{-\frac{n} {2}}~exp(-\frac{1}{2\sigma^2} \sum_i^n (y_i-\mu_i))  && \\
+&& f(\vec{y};\vec{\beta}) &= \prod_i^n \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i)^2)  && \text{joint pdf of $y_i$}\\
+&&  &=  (\sqrt{2\pi\sigma^2})^{-\frac{n} {2}}~exp(-\frac{1}{2\sigma^2} \sum_i^n (y_i-\mu_i)^2)  && \\
 \\
+&& l(\vec{\beta}) &= -\frac{n}{2}log(2\pi\sigma^2) - \frac {1} {2\sigma^2} \sum_i^n(y_i-\mu_i)^2   && \text{taking log of the joint pdf to get log likelihood function of $\vec{\beta}$}\\
 \cdots
 \end{alignat*}
 $$
