@@ -153,7 +153,8 @@ $$
 && & && \text{and the 2nd term is $\frac{1} {2\sigma^2}$ times $(-\sum_i^n(y_i-\mu_i)^2)$ which,} \\
 && & && \text{$\frac{1} {2\sigma^2}$ is a +ve constant.  Therefore, we only need to maximize} \\ 
 && & && \text{$(-\sum_i^n(y_i-\mu_i)^2)$ to find the MLE or equivalently minimize} \\
-&& & && \text{$(\sum_i^n(y_i-\mu_i)^2)$} \\ 
+&& & && \text{$(\sum_i^n(y_i-\mu_i)^2)$} \\
+&& MLE(\vec{\beta})&=arg\ \min_{\vec{\beta}} \sum_i^n(y_i-\mu_i)^2) && \\ 
 \end{alignat*}
 $$
 
