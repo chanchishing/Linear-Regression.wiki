@@ -134,7 +134,7 @@ $$
 \begin{alignat*}{4}
 && y_i &= \beta_0+\beta_1x_i+\cdots+\beta_px_p + \epsilon_i && \\
 && \widehat{\epsilon_i} &= \widehat{y_i} - (\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p) && \\
-&& \widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow y_i~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \text{by linear transformation of normal distribution}\\
+&& \widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow \widehat{y_i}~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \text{by linear transformation of normal distribution}\\
 \end{alignat*}
 $$
 
