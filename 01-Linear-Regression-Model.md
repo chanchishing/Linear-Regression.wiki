@@ -128,13 +128,13 @@ In the case the Linear Regression assumptions are met and the solution of $\wide
 
 ### The least square solution is also MLE of $\beta$
 
-Assuming $\epsilon_i~\overset{\text{iid}}{\sim}~N(0,\sigma^2)$, the least square estimator, $\widehat{\vec{\beta}}$, is also the Maximum Likelihood Estimator:
+Assuming $\widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2)$, the least square estimator, $\widehat{\vec{\beta}}$, is also the Maximum Likelihood Estimator:
 
 $$
 \begin{alignat*}{4}
 && y_i &= \beta_0+\beta_1x_i+\cdots+\beta_px_p + \epsilon_i && \\
-&& \epsilon_i &= y_i - (\beta_0+\beta_1x_i+\cdots+\beta_px_p) && \\
-&& \epsilon_i~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow y_i~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \\
+&& \widehat{\epsilon_i} &= y_i - (\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p) && \\
+&& \widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow y_i~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \text{by linear transformation of normal distribution}\\
 \end{alignat*}
 $$
 
