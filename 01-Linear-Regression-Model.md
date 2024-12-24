@@ -156,7 +156,7 @@ $$
 && & && \text{$(\sum_i^n(y_i-\mu_i)^2)$} \\
 && MLE(\vec{\beta})&=arg\ \min_{\vec{\beta}} \sum_i^n(y_i-\mu_i)^2) && \\ 
 &&                 &=arg\ \min_{\vec{\beta}} (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \because \mu_i=\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p \\
-&&                 &=arg\ \min_{\vec{\beta}} (\vec{y}- X\vec{\beta})^T(\vec{y}-X\vec{\beta}) && \text{same minimization formula of the least square} \\
+&&                 & && \text{same minimization formula of the least square} \\
 \end{alignat*}
 $$
 
