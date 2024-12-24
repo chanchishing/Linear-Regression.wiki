@@ -133,7 +133,7 @@ Assuming $\widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2)$, the le
 $$
 \begin{alignat*}{4}
 && y_i &= \beta_0+\beta_1x_i+\cdots+\beta_px_p + \epsilon_i && \\
-&& \widehat{\epsilon_i} &= y_i - (\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p) && \\
+&& \widehat{\epsilon_i} &= \widehat{y_i} - (\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p) && \\
 && \widehat{\epsilon_i}~\overset{\text{iid}}{\sim}~N(0,\sigma^2) &\Rightarrow y_i~\overset{\text{iid}}{\sim}~N(\beta_0+\beta_1x_i+\cdots+\beta_px_p,\sigma^2) && \text{by linear transformation of normal distribution}\\
 \end{alignat*}
 $$
@@ -142,7 +142,7 @@ $$
 $$
 \begin{alignat*}{4}
 && f(y_i;\vec{\beta}) &= \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{marginal pdf of a $y_i$}\\
-&&  &  && \text{and also note $\mu_i=\beta_0+\beta_1x_i+\cdots+\beta_px_p$}\\
+&&  &  && \text{and also note $\mu_i=\widehat{\beta_0}+\widehat{\beta_1}x_i+\cdots+\widehat{\beta_p}x_p$}\\
 \\
 && f(\vec{y};\vec{\beta}) &= \prod_i^n \frac{1} {\sqrt{2\pi\sigma^2}}exp(-\frac{1}{2\sigma^2}(y_i-\mu_i))  && \text{joint pdf of $y_i$}\\
 &&  &=  (\sqrt{2\pi\sigma^2})^{-\frac{n} {2}}~exp(-\frac{1}{2\sigma^2} \sum_i^n (y_i-\mu_i))  && \\
