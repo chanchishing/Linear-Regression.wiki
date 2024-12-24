@@ -151,7 +151,7 @@ $$
 && & && \text{To find the MLE of $\vec{\beta}$ we need to maximize the loglikelihood function } \\
 && & && \text{$l(\vec{\beta})$, the first term the loglikelihood function is independent of $\vec{\beta}$}  \\
 && & && \text{and the 2nd term is $\frac{1} {2\sigma^2}$ times $(-\sum_i^n(y_i-\mu_i)^2)$ which,} \\
-&& & && \text{$\frac{1} {2\sigma^2}$ is also a constant, effectively we 
+&& & && \text{$\frac{1} {2\sigma^2}$ is also a constant, effectively we} \\ 
 \end{alignat*}
 $$
 
