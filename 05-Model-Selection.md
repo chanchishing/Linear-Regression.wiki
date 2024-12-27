@@ -144,12 +144,20 @@ $$
 \end{alignat*}
 $$
 
-Let $RSS_{reduce}$ and $RSS_{full}$ be the RSS of a reduced modle (1 parameter) and a full model (2 parameter) respectively.
+Let $RSS_{reduce}$ and $RSS_{full}$ be the RSS of a reduced model (1 parameter) and a full model (2 parameter) respectively.
 
 $$
 \begin{alignat*}{4}
-&&RSS_{reduce} &= \sum\limits_{i=0}^n (Y_i-\beta_0 - \beta_1x_{i,1})&& \\
-&&RSS_{full} &= \sum\limits_{i=0}^n (Y_i-\beta_0 - \beta_1x_{i,1} - \beta_1x_{i,1})2&& \\
+&&RSS_{reduce} &= \sum\limits_{i=0}^n {(Y_i - \beta_0 - \beta_1x_{i,1})}^2&& \\
+&&RSS_{full} &= \sum\limits_{i=0}^n {(Y_i - \beta_0 - \beta_1x_{i,1} - \beta_2x_{i,2})}^2&& \\
 \end{alignat*}
 $$
- 
+
+Let \widehat{\beta_0} and \widehat{\beta_1} be the solution of the reduced model and we plug the solution of the reduced model into the $RSS_{full}$ formula and set $\beta_2=0$ for the full model: 
+
+$$
+\begin{alignat*}{4}
+&&RSS_{reduce} &= \sum\limits_{i=0}^n {(Y_i - \widehat{\beta_0} - \widehat{\beta_1}x_{i,1})}^2&& \\
+&&RSS_{full} &= \sum\limits_{i=0}^n {(Y_i -   \widehat{\beta_0} - \widehat{\beta_1}x_{i,1} - 0x_{i,2})}^2&& \\
+\end{alignat*}
+$$ 
