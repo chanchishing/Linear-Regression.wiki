@@ -131,3 +131,11 @@ $$
 $$ 
 
 Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  The BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$).
+
+### Adjusted $R^2$
+
+A large $R^2$ (Coefficient of Determination) of a linear regression means it better explain the variability of data **but** it also always increase with the number of predictor, so it cannot be use directly to compare models with different numbers of predictors.
+
+The institution that $R^2$ is always bigger for a larger model is:
+
+
