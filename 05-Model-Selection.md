@@ -171,6 +171,6 @@ The adjusted $R^2$, $R^2_{adjusted}$, which is adjusted by the no. of parameters
 
 $$
 \begin{alignat*}{4}
-&&R^2_{adjusted} &= 1 - \frac{\frac{RSS}{(n-(p+1)}} {\frac{TSS}{(n-1)}} && \\
+&&R^2_{adjusted} &= 1 - \frac{~~~~~\frac{RSS}{(n-(p+1)}~~~~~} {\frac{TSS}{(n-1)}} && \\
 \end{alignat*}
 $$
