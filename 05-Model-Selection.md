@@ -157,13 +157,6 @@ Let $\widehat{\beta_0}$ and $\widehat{\beta_1}$ be the solution of the reduced m
 
 $$
 \begin{alignat*}{4}
-&&RSS_{reduce} &= \sum\limits_{i=0}^n {(Y_i - \widehat{\beta_0} - \widehat{\beta_1}x_{i,1})}^2&& \\
-&&RSS_{full} &= \sum\limits_{i=0}^n {(Y_i -   \widehat{\beta_0} - \widehat{\beta_1}x_{i,1} - 0x_{i,2})}^2&& \\
-\end{alignat*}
-$$ 
-
-$$
-\begin{alignat*}{4}
 &&\sum\limits_{i=0}^n {(Y_i - \widehat{\beta_0} - \widehat{\beta_1}x_{i,1})}^2 &= \sum\limits_{i=0}^n {(Y_i -   \widehat{\beta_0} - \widehat{\beta_1}x_{i,1} - 0x_{i,2})}^2&& \\
 && & &&\\
 && & &&\\
