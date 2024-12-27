@@ -162,34 +162,3 @@ $$
 \end{alignat*}
 $$ 
 
-
-\documentclass{article}
-\usepackage{graphicx}
-\usepackage{mathtools}
-\usepackage{adjustbox}
-
-\newcommand{\veq}{\mathrel{\rotatebox{90}{$=$}}}
-\newcommand{\vneq}{\mathrel{\rotatebox{90}{$\neq$}}}
-\newcommand*{\VerticalRelations}[5]{%
-    % #1 = center
-    % #2 = above
-    % #3 = symbol above
-    % #4 = below
-    % #5 = symbol below
-    \adjustbox{stack=cc}{%
-        \ensuremath{#2}\\%
-        \ensuremath{\mathclap{#3}}\\%
-        \ensuremath{#1}\\%
-        \ensuremath{#5}\\%
-        \ensuremath{\mathclap{#4}}%
-    }%
-}%
-\begin{document}
-\[
-    A = \VerticalRelations{0}{C}{\veq}{D}{\vneq} \neq B
-\]
-and check appropriate spacing for longer ``above" and ``below" text:
-\[
- A = \VerticalRelations{0}{C}{\veq}{D\neq B}{\vneq} \neq B
- \]
-\end{document}
