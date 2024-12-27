@@ -162,3 +162,12 @@ $$
 \end{alignat*}
 $$ 
 
+$$
+\begin{alignat*}{4}
+&&\sum\limits_{i=0}^n {(Y_i - \widehat{\beta_0} - \widehat{\beta_1}x_{i,1})}^2 &= \sum\limits_{i=0}^n {(Y_i -   \widehat{\beta_0} - \widehat{\beta_1}x_{i,1} - 0x_{i,2})}^2&& \\
+&& & &&\\
+&& & &&\\
+\\
+&& RSS_{reduce}(solved) &= RSS_{full} (\text{use reduced model solution, other parameter set to zero})&&
+\end{alignat*}
+$$
