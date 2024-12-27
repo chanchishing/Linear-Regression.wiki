@@ -153,7 +153,7 @@ $$
 \end{alignat*}
 $$
 
-Let $\widehat{\beta_0}$ and $\widehat{\beta_1}$ be the solution of the reduced model and we plug the solution of the reduced model into the $RSS_{full}$  and set other $\beta$'s to zero for the full model: 
+Let $\widehat{\beta_0}$ and $\widehat{\beta_1}$ be the solution of the reduced model and we plug the solution to both the RSS formula of the reduced and full model and set value of other $\beta$'s in the full model to zero, they will have the same value: 
 
 $$
 \begin{alignat*}{4}
@@ -165,9 +165,9 @@ $$
 \end{alignat*}
 $$
 
-Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(\beta's=solution)$, therefore $R^2$ of a model with more parameter is always at bigger (or equal to) a smaller model.
+Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(\beta's=solution)$, therefore $R^2$ of a model with more parameter is always larger (or equal to) than that of a smaller model.
 
-The adjusted $R^2$, $R^2_{adjusted}$ is adjusted by the the degrees of freedom of RSS and TSS respectively, which depends on the no. of parameters and the size of the dataset, is defined as below:
+The adjusted $R^2$, $R^2_{adjusted}$ adjusted the $R^2$ by the the degrees of freedom of RSS and TSS respectively, which depends on the no. of parameters and the size of the dataset, the adjusted $R^2$ is defined as below:
 
 $$
 \begin{alignat*}{4}
