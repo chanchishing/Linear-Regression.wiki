@@ -166,3 +166,11 @@ $$
 $$
 
 Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(\beta's=solution)$, therefore $R^2$ of a model with more parameter is always at bigger (or equal to) a smaller model.
+
+The adjusted-$R^2$ is defined as below:
+
+$$
+\begin{alignat*}{4}
+&&R^2_{adjusted} &= 1 - \frac{\frac{RSS}{(n-(p+1)}} {\frac{TSS}{(n-1)}} && \\
+\end{alignat*}
+$$
