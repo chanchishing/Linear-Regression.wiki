@@ -134,7 +134,7 @@ Compare the BIC formula to the AIC, the only difference is in the first term, th
 
 ### Adjusted $R^2$
 
-A large $R^2$ (Coefficient of Determination) of a linear regression means it better explain the variability of data **but** it also always increase with the number of predictor, so it cannot be use directly to compare models with different numbers of predictors.
+A large $R^2$ ([Coefficient of Determination](https://github.com/chanchishing/Linear-Regression/wiki/02-Coefficient-of-Determination-and-Sum-of-Squares#coefficient-of-determination-r2)) of a linear regression means it better explain the variability of data **but** it also always increase with the number of predictor, so it cannot be use directly to compare models with different numbers of predictors.
 
 The intitution that $R^2$ is always bigger for a larger model is:
 
