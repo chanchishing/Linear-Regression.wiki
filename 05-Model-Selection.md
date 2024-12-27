@@ -164,3 +164,5 @@ $$
 && RSS_{reduce}(solved) &= RSS_{full} (\text{use reduced model solution, other parameter set to zero})&&
 \end{alignat*}
 $$
+
+Since the least square solution is to reduce the RSS and the above, the solution of the $RSS_{full}$ would be at least as small as $RSS_{reduce}$, therefore $R^2$ of a model with more parameter is always at least bigger than a smaller model.
