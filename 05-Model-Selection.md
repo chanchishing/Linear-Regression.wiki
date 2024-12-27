@@ -153,7 +153,7 @@ $$
 \end{alignat*}
 $$
 
-Let \widehat{\beta_0} and \widehat{\beta_1} be the solution of the reduced model and we plug the solution of the reduced model into the $RSS_{full}$ formula and set $\beta_2=0$ for the full model: 
+Let $\widehat{\beta_0}$ and $\widehat{\beta_1}$ be the solution of the reduced model and we plug the solution of the reduced model into the $RSS_{full}$ formula and set $\beta_2=0$ for the full model: 
 
 $$
 \begin{alignat*}{4}
