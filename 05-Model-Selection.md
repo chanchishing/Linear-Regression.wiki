@@ -174,9 +174,8 @@ $$
 &&R^2_{adjusted} &= 1 - \dfrac{~~~~~\dfrac{RSS}{(n-(p+1)}~~~~~} {\dfrac{TSS}{(n-1)}} 
 && \\
 && &= 1 - (\dfrac{RSS} {TSS })~(\dfrac{n-1}{n-p-1}) && \\
-&& &\text{As discussed above increase $p$ will increase RSS,} && \\
-&& &\text{if we add a parameter ($p+1$), and the resultant increase in RSS} &&\\
-&& &\text{is big enough to offset the increase in $p$ giving an}  && \\
-&& &\text{overall in increase $R^2_{adjusted}$, it is justify to add the new parameter} && \\
+&& &\text{As discussed above increase $p$ will increase RSS, if we add a parameter ($p+1$), to the model} && \\
+&& &\text{and the resultant increase in RSS is big enough to offset the increase in $p$ giving an} &&\\
+&& &\text{overall value increase of $R^2_{adjusted}$, it is justify to add the new parameter} && \\
 \end{alignat*}
 $$
