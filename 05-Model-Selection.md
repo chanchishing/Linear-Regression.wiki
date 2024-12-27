@@ -165,4 +165,4 @@ $$
 \end{alignat*}
 $$
 
-Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(solution)$, therefore $R^2$ of a model with more parameter is always at least bigger than a smaller model.
+Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(solution)$, therefore $R^2$ of a model with more parameter is always at bigger than (or equal to) a smaller model.
