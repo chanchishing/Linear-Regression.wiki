@@ -167,10 +167,16 @@ $$
 
 Since the least square solution is to find $\beta$'s that gives the smallest RSS, the solution of the $RSS_{full}$ must be smaller (or equal) to $RSS_{reduce}(\beta's=solution)$, therefore $R^2$ of a model with more parameter is always at bigger (or equal to) a smaller model.
 
-The adjusted $R^2$, $R^2_{adjusted}$, which is adjusted by the no. of parameters and the size of the dataset, is defined as below:
+The adjusted $R^2$, $R^2_{adjusted}$ is adjusted by the the degrees of freedom of RSS and TSS respectively, which depends on the no. of parameters and the size of the dataset, is defined as below:
 
 $$
 \begin{alignat*}{4}
-&&R^2_{adjusted} &= 1 - \dfrac{~~~~~\dfrac{RSS}{(n-(p+1)}~~~~~} {\dfrac{TSS}{(n-1)}} && \\
+&&R^2_{adjusted} &= 1 - \dfrac{~~~~~\dfrac{RSS}{(n-(p+1)}~~~~~} {\dfrac{TSS}{(n-1)}} 
+&& \\
+&& &= 1 - (\dfrac{RSS} {TSS })~(\dfrac{n-1}{n-p-1}) && \\
+&& &\text{As discussed above increase $p$ will increase RSS,} && \\
+&& &\text{if we add a parameter ($p+1$), and the resultant increase in RSS} &&\\
+&& &\text{is big enough to offset the increase in $p$ giving an}  && \\
+&& &\text{overall in increase $R^2_{adjusted}$, it is justify to add the new parameter} && \\
 \end{alignat*}
 $$
