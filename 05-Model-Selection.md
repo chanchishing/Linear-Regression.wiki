@@ -136,6 +136,20 @@ Compare the BIC formula to the AIC, the only difference is in the first term, th
 
 A large $R^2$ (Coefficient of Determination) of a linear regression means it better explain the variability of data **but** it also always increase with the number of predictor, so it cannot be use directly to compare models with different numbers of predictors.
 
-The institution that $R^2$ is always bigger for a larger model is:
+The intitution that $R^2$ is always bigger for a larger model is:
 
+$$
+\begin{alignat*}{4}
+&&R^2 &= 1 - \frac{RSS} {TSS} && \text{TSS is constant of the same dataset, therefore $R^2$ increase if RSS decrease }\\
+\end{alignat*}
+$$
 
+Let $RSS_{reduce}$ and $RSS_{full}$ be the RSS of a reduced modle (1 parameter) and a full model (2 parameter) respectively.
+
+$$
+\begin{alignat*}{4}
+&&RSS_{reduce} &= \sum\limits_{i=0}^n (Y_i-\beta_0 - \beta_1x_{i,1})&& \\
+&&RSS_{full} &= \sum\limits_{i=0}^n (Y_i-\beta_0 - \beta_1x_{i,1} - \beta_1x_{i,1})2&& \\
+\end{alignat*}
+$$
+ 
