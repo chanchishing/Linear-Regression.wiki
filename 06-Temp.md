@@ -13,4 +13,4 @@ We assume the inverse of $(X^TX)$ exists so as we could find the solution of $\w
 
 Collinearity problem also applicable to the case even columns are not strictly dependent on (combination) of others mathematically but there is a "near" dependency relationship. In this case although the inverse of $(X^TX)$ is theoretically exist, the solution of $(X^TX)^{-1}$ is (ill-conditioned) very sensitive to small change in the $X$ matrix (as elements in the inverse matrix very close to zero) making the least square solution unreliable.
 
-If $X$ contains collinear predictor columns, we can say the model is misspecified and should be avoided. Then we need to decide which of the colinear predictor needed to be removed from the model.
+If $X$ contains collinear predictor columns, we can say the model is misspecified and should be avoided. This give rise to the problem that we need to decide which of the collinear predictor we needed to removed from the model.
