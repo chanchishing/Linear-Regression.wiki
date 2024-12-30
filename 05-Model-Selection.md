@@ -6,6 +6,8 @@ To decide what predictors to be include in the linear regression model to avoid 
 
 * Criterion-based methods: AIC, BIC, adjusted $R^2$
 
+* Mean squared prediction error (MSPE)
+
 ### Testing based methods
 Testing based methods based on [hypothesis test (t-test,F-test of linear regression)](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model)
 
@@ -180,3 +182,16 @@ $$
 && &\text{value increase of $R^2_{adjusted}$ then it is justify to add the new parameter.} && \\
 \end{alignat*}
 $$
+
+### Mean Squared Prediction Error (MSPE)
+
+If we have the solution of a fitted model, we can predict value of response $\widehat{\beta^\*}$ of new data (new observation) $X^\*$ using the solution of least square $\widehat{\beta}$
+
+$$
+\begin{alignat*}{4}
+&&\widehat{y} &= X~\widehat{\beta} && \text{solution of least square}\\
+&&\widehat{y^\*} &= X^\*~\widehat{\beta} && \text{plug in new observation $X^\*$ and predict the response $\widehat{y^\*}$} \\
+\end{alignat*}
+$$
+
+
