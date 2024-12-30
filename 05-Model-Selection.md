@@ -132,7 +132,7 @@ $$
 \end{alignat*}
 $$ 
 
-Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  The BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$).
+Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  When compare to AIC, the BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$).
 
 ### Adjusted $R^2$
 
