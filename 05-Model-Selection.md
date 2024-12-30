@@ -203,3 +203,4 @@ $$
 \end{alignat*}
 $$
 
+So that we could use MSPE to compare model with different regression parameters using the same training/test data split (say 80/20 split), the model with the lowest MSPE will be the best model.
