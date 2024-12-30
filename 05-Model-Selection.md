@@ -194,4 +194,6 @@ $$
 \end{alignat*}
 $$
 
+If we split the full dataset into training dataet and test dataset as $X$ and $X^\*$ set respectively, we can calculate the Mean Squared Prediction Error (MSPE) of the model of the test dataset , as we know the difference between the true value of $y$ and the predicted value $y^\*$.
+
 
