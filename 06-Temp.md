@@ -9,7 +9,7 @@ $$
 \end{alignat*}
 $$
 
-We assume the inverse of $(X^TX)$ exists so as we could find the solution of $\widehat{\beta}$.  If some of the columns in $X$ are dependent on (combination) of other columns, $(X^TX)$ will not have a inverse and there will be no unique solution of $\widehat{\beta}$.  
+We assume the inverse of $(X^TX)$ exists so as we could find the solution of $\widehat{\beta}$.  If some of the columns in $X$ are dependent on (combination) of other columns in $X$, $(X^TX)$ will not have a inverse and there will be no unique solution of $\widehat{\beta}$.  
 
 Collinearity problem also applicable to the case even columns are not strictly dependent on (combination) of others mathematically but there is a "near" dependency relationship. In this case although the inverse of $(X^TX)$ is theoretically exist, the solution of $(X^TX)^{-1}$ is (ill-conditioned) very sensitive to small change in the $X$ matrix (as elements in the inverse matrix very close to zero) making the least square solution unreliable.
 
