@@ -50,3 +50,7 @@ $$
 $$
 
 We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need to look into the j-th predicator to do something to handle the collinearity in data.
+
+#### Condition number of $(X^TX)$
+
+It can be shownd that $X^TX$ is of a type of square matrix that named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers. 
