@@ -15,4 +15,10 @@ Collinearity problem also applicable to the case even columns are not strictly d
 
 If $X$ contains collinear predictor columns, we can say the model is misspecified and should be avoided. This give rise to the problem that we need to decide which of the collinear predictor we needed to removed from the model.
 
-In some situation, collinearity can also occurred even the predictors are not dependent but we just have too few data points (lack of information), the $X$ is a wide matrix. 
+In some situation, collinearity can also occurred even the predictors are not dependent but we just have too few data points (lack of information), the $X$ is a wide matrix.
+
+
+### Detection of Collinearity 
+
+* a
+* b
