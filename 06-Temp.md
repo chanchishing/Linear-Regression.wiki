@@ -41,11 +41,13 @@ $$
 && Var(\widehat{\beta_j})  &= \dfrac {\sigma^2} {\sum_{i=1}^n (x_{i,j}-\overline{x_j})^2} \times \dfrac {1} {1-R_j^2} && \\
 \\
 &&                         &\text{where $j$ is the index of a predictor in the model i.e. $j=1,\cdots,p$} && \\
-&&                         &\text{The term $\dfrac {1} {1-R_j^2}$ of $Var(\widehat{\beta_j})$ is called the Variance Inflation Factor(VIF).} && \\
+&&                         &\text{The term $\dfrac {1} {1-R_j^2}$ of $Var(\widehat{\beta_j})$ is called the Variance Inflation Factor(VIF) of $j$.} && \\
 &&                         &\text{The $R_j^2$ in the VIR denominator is the $R^2$ of the linear regression of model $x_j$} &&  \\
 &&                         &\text{based on all predictors in the model except $x_j$.  Therefore, if $x_j$ has a highly}  && \\
-&&                         &\text{correlated to other predictors, $R_j^2$ will be close to 1, making the VIF large and hence inflate}  && \\
-&&                         &\text{the value of $Var(\widehat{\beta_j})$.}  && \\
-&&                         &\text{We could just to calculate the value of VIF, if it is large then it indicates there is collinearity in $X$}  && \\
+&&                         &\text{correlated to other predictors, $R_j^2$ will be close to 1, making the VIF large}  && \\
+&&                         &\text{and hence inflate the value of $Var(\widehat{\beta_j})$.}  && \\
+&&                         &\text{We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine} && \\
+&&                         &\text{if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need}  && \\
+&&                         &\text{to look into the j-th predicator to do something to handle the collinearity in data.}  && \\
 \end{alignat*}
 $$
