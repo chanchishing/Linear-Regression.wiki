@@ -46,8 +46,7 @@ $$
 &&                         &\text{based on all predictors in the model except $x_j$.  Therefore, if $x_j$ has a highly}  && \\
 &&                         &\text{correlated to other predictors, $R_j^2$ will be close to 1, making the VIF large}  && \\
 &&                         &\text{and hence inflate the value of $Var(\widehat{\beta_j})$.}  && \\
-&&                         &\text{We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine} && \\
-&&                         &\text{if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need}  && \\
-&&                         &\text{to look into the j-th predicator to do something to handle the collinearity in data.}  && \\
 \end{alignat*}
 $$
+
+We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need to look into the j-th predicator to do something to handle the collinearity in data.
