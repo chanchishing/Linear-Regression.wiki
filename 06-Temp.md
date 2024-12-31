@@ -32,10 +32,13 @@ If we have exact collinearity in our model, the standard error $\widehat{\beta}$
 
 In addition, due to $\widehat{\beta}$ will have a large standard error (variance) if there is collinearity, if the sign (+ve or -ve) of the $\widehat{\beta}$ is different from what the direction that we have a good reason (from known physical law, common sense) believed to be, this may be an indicator of collinearity exists between predictors in the model. 
 
-#### Large Variance Inflation factors$
+#### Large Variance Inflation Factors (VIF)
 
 $$
 \begin{alignat*}{4}
-&& Var(\widehat{\beta_j})  &= \dfrac {\sigma^2} {\sum_{i=1}^n (x_{i,j}-\overline{x_j})^2} \times \dfrac {1} {1-R_j^2}&& \text{}\\
+&& Var(\widehat{\beta_j})  &= \dfrac {\sigma^2} {\sum_{i=1}^n (x_{i,j}-\overline{x_j})^2} \times \dfrac {1} {1-R_j^2} && \\
+\\
+&&                         &\text{where $j$ is the index of a predictor in the model i.e. $j=1,\cdots,p$} && \\
+&&                         &\text{$R_j^2$ is the $R^2$ of the regression of model $x_j$ based on all other predictors in the model}  && \\
 \end{alignat*}
 $$
