@@ -53,4 +53,4 @@ We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to d
 
 #### Condition number of $(X^TX)$
 
-It can be shownd that $X^TX$ is of a type of square matrix that named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers. 
+It can be shown that $X^TX$ is of a special kind of square matrix named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers. 
