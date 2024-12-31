@@ -34,17 +34,18 @@ In addition, due to $\widehat{\beta}$ will have a large standard error (variance
 
 #### Large Variance Inflation Factors (VIF)
 
-From the discussion of the above two points, a large variance of indicates collinearity problem of linear regression.  It can be shown that the variance of the j-th parameter $\widehat{\beta_j}$ in a linear regression model is:
+From the discussion on $(X^TX)^{-1}$ above, a large variance of $\widehat{\beta}$ indicates collinearity problem of linear regression.  It can be shown that the variance of the j-th parameter $\widehat{\beta_j}$ in a linear regression model is:
 
 $$
 \begin{alignat*}{4}
 && Var(\widehat{\beta_j})  &= \dfrac {\sigma^2} {\sum_{i=1}^n (x_{i,j}-\overline{x_j})^2} \times \dfrac {1} {1-R_j^2} && \\
 \\
 &&                         &\text{where $j$ is the index of a predictor in the model i.e. $j=1,\cdots,p$} && \\
-&&                         &\text{The term $\dfrac {1} {1-R_j^2}$ of $Var(\widehat{\beta_j})$is called the Variance Inflation Factor(VIF).} && \\
+&&                         &\text{The term $\dfrac {1} {1-R_j^2}$ of $Var(\widehat{\beta_j})$ is called the Variance Inflation Factor(VIF).} && \\
 &&                         &\text{The $R_j^2$ in the VIR denominator is the $R^2$ of the linear regression of model $x_j$} &&  \\
 &&                         &\text{based on all predictors in the model except $x_j$.  Therefore, if $x_j$ has a highly}  && \\
 &&                         &\text{correlated to other predictors, $R_j^2$ will be close to 1, making the VIF large and hence inflate}  && \\
 &&                         &\text{the value of $Var(\widehat{\beta_j})$.}  && \\
+&&                         &\text{We could just to calculate the value of VIF, if it is large then it indicates there is collinearity in $X$}  && \\
 \end{alignat*}
 $$
