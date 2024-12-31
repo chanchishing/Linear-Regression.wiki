@@ -36,6 +36,6 @@ In addition, due to $\widehat{\beta}$ will have a large standard error (variance
 
 $$
 \begin{alignat*}{4}
-&&   &=   && \text{}\\
+&& Var(\widehat{\beta_j})  &= \dfrac {\sigma^2} {\sum_{i=1}^n (x_{i,j}-\overline{x_j})^2} \times \dfrac {1} {1-R_j^2}&& \text{}\\
 \end{alignat*}
 $$
