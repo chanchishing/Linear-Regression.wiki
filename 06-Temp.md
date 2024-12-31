@@ -26,6 +26,8 @@ Calculate correlation matrix between predictors and plot them in pairwise plot. 
 
 #### Examine the signs and standard error of $\widehat{\beta}$
 
+Due to the mathematical instability in finding $(X^TX)^{-1}$ if there is collinearity among predictors, we may observe:
+
 If we have exact collinearity in our model, the standard error $\widehat{\beta}$ will be infinity as we do not have $(X^TX)^{-1}$.  If we have a "near- collinearity" in our model, we will have a very large standard error.
 
-In addition, if the sign (+ve or -ve) of the $\widehat{\beta}$ is different from what the direction that we have a good reason (from known physical law, common sense) believed to be, this is also a good indicator that collinearity exists between predictors in the model. 
+In addition, due to $\widehat{\beta}$ will have a large standard error (variance) if there is collinearity, if the sign (+ve or -ve) of the $\widehat{\beta}$ is different from what the direction that we have a good reason (from known physical law, common sense) believed to be, this may be an indicator of collinearity exists between predictors in the model. 
