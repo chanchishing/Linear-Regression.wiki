@@ -50,7 +50,7 @@ $$
 \end{alignat*}
 $$
 
-$R^2$ is between $0$ and $1$. If the model **is correct** (see "mislead" paragraph below), $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
+$R^2$ is between $0$ and $1$. If the model **is correct** (see "mislead" paragraph below) $R^2$ is close to 1 (meaning RSS is small), $R^2$ is interpreted as the proportion of observed variation explained by the regression model.  
 
 <br>
 
