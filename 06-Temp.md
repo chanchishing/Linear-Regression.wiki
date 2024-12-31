@@ -25,3 +25,7 @@ In some situation, collinearity can also occurred even the predictors are not de
 Calculate correlation matrix between predictors and plot them in pairwise plot.  If there is a high correlation between two predictors, consider remove one of them from the model.  However, pairwise correlation plot is only useful when there is a direct correlation between two predictors, it is more difficult to detect dependency in the pairwise plot, if a predictor is correlated to combination of predictors in the model.
 
 #### Examine the signs and standard error of $\widehat{\beta}$
+
+If we have exact collinearity in our model, the standard error $\widehat{\beta}$ will be infinity as we do not have $(X^TX)^{-1}$.  If we have a "near- collinearity" in our model, we will have a very large standard error.
+
+In addition, if the sign (+ve or -ve) of the $\widehat{\beta}$ is different from what the direction that we have a good reason (from known physical law, common sense) believed to be, this is also a good indicator that collinearity exists between predictors in the model. 
