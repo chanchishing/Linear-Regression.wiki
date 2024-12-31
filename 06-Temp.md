@@ -20,5 +20,8 @@ In some situation, collinearity can also occurred even the predictors are not de
 
 ### Detection of Collinearity 
 
-* a
-* b
+#### Pairwise Correlation Plot
+
+Calculate correlation matrix between predictors and plot them in pairwise plot.  If there is a high correlation between two predictors, consider remove one of them from the model.  However, pairwise correlation plot is only useful when there is a direct correlation between two predictors, it is more difficult to detect dependency in the pairwise plot, if a predictor is correlated to combination of predictors in the model.
+
+#### b
