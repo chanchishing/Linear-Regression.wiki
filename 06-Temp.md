@@ -61,4 +61,6 @@ $$
 \end{alignat*}
 $$
 
-From linear algebra we know, if the condition number is large (say $\kappa>30$) means the matrix is ill-conditioned and mathematically instable to invert.  Therefore if the $\kappa$ value in of $(X^X)$ is large, there is collinearity in the matrix.
+From linear algebra we know, if the condition number is large (say $\kappa>30$) means the matrix is ill-conditioned and mathematically instable to invert.  Therefore if the $\kappa$ value in of $(X^TX)$ is large, there is collinearity in the matrix.
+
+If ``R`` , we can use the ``kappa()`` function to calculate the condition number of a matrix.
