@@ -51,6 +51,14 @@ $$
 
 We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need to look into the j-th predicator to do something to handle the collinearity in data.
 
-#### Condition number of $(X^TX)$
+#### Condition number, $\kappa$, of $(X^TX)$
 
-It can be shown that $X^TX$ is of a special kind of square matrix named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers. 
+It can be shown that $X^TX$ belongs to a special kind of square matrix named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers.  The condition number, $\kappa$, of a matrix is the square root of the largest eigen value of the matrix over the smallet eigen value of the matrix:
+
+$$
+\begin{alignat*}{4}
+&& \kappa  &= \sqrt{\dfrac{\lambda_{largest}} {\lambda_{smallest}}} && \\
+\end{alignat*}
+$$
+
+From linear algebra, if the condition number is large (say $\keppa$>30) means the matrix is ill-conditioned and mathematically instable to invert.  Therefore if the $\keppa$ value in of $(X^X)$ is large, there is collinearity in the matrix.
