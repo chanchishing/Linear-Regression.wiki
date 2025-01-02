@@ -64,3 +64,14 @@ $$
 From linear algebra we know, if the condition number is large (say $\kappa>30$) means the matrix is ill-conditioned and mathematically instable to invert.  Therefore if the $\kappa$ value in of $(X^TX)$ is large, there is collinearity in the matrix.
 
 If ``R`` , we can use the ``kappa()`` function to calculate the condition number of a matrix.
+
+
+### Fixing Collinearity
+
+#### Remove collinearly related predictors
+
+Model Selection method may remove collinearly related predictors.   In choosing predictor to remove when we are doing casual relationship study, we should remove predictors that are **NOT** casually related to the response.
+
+#### Using alternative estimation instead  of Linear Regression (e.g. Ridge Regression)
+
+#### Apply Principal Component Analysis (PCA) to reduce dimension (no. of predictors) in the dataset and the resultant dataset of PCA will be less correlated.
