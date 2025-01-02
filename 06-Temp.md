@@ -51,6 +51,8 @@ $$
 
 We could just calculate VIF, instead of the whole $Var(\widehat{\beta_j})$, to determine if there is collinearity in $X$.  In general if $VIF_j$ is bigger than 5~10, we would need to look into the j-th predicator to do something to handle the collinearity in data.
 
+There is a ``vif()`` function in  the ``car`` library of ``R`` to help to calculate the vif's of predictors in a linear regression model produced by the ``lm()`` function.
+
 #### Condition number, $\kappa$, of $(X^TX)$
 
 It can be shown that $X^TX$ belongs to a special kind of square matrix named as Gram Matrix. A Gram Matrix has the property that norms are at the diagonal and inner products are in the off diagonal.  Gram Matrix are also positive-definite meaning the eigenvalues (often denote as $\lambda$'s) of the matrix are positive real numbers.  The condition number, $\kappa$, of a matrix is the square root of the largest eigen value of the matrix over the smallet eigen value of the matrix:
@@ -63,7 +65,7 @@ $$
 
 From linear algebra we know, if the condition number is large (say $\kappa>30$) means the matrix is ill-conditioned and mathematically instable to invert.  Therefore if the $\kappa$ value in of $(X^TX)$ is large, there is collinearity in the matrix.
 
-If ``R`` , we can use the ``kappa()`` function to calculate the condition number of a matrix.
+In ``R`` , we can use the ``kappa()`` function to calculate the condition number of a matrix.
 
 
 ### Fixing Collinearity
