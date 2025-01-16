@@ -49,7 +49,7 @@ $$
 
 For a Linear Regress Model to be (usable) accurate, the below assumptions should (generally) be met in the decreasing order of importance.
 
-- Linearity, the response variable can be represent by a linear equation
+- Linearity, the response variable can be represent by a linear equation.  For the case that a predictor is **perfectly correlated** to another predictor (or combination of multiple predictors).  There will be no unique solution for the parameters.  In that case the linear regression model is said to be **non-identifiable**.  If the predictors are very closely correlated, the solution of the parameters will have a very high variance, the parameter is sensitive to small change of values in $X$.
 
 $$
 \begin{alignat*}{4}
@@ -65,8 +65,6 @@ $$
 &&Cov(\epsilon_i,\epsilon_j) &= 0  && \text{where } i \ne j\\
 \end{alignat*}
 $$
- 
-For the case that a predictor is **perfectly correlated** to another predictor (or combination of multiple predictors).  There will be no unique solution for the parameters.  In that case the linear regression model is said to be non-identifiable.  If the predictors are very closely correlated, the solution of the parameters will have a very high variance, the parameter is sensitive to small change of values in $X$.
 
 - Homoscedasticity (constant variance), variance of observation, captured error is the same (a constant)
 
