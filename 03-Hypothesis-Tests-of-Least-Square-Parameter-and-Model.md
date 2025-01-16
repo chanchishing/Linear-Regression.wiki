@@ -15,9 +15,9 @@ Note the variance $\sigma^2(X^TX)^{-1}$ is a variance covariance matrix of dimen
 
 ## t-test on Regression Parameter 
 
-### Hypothesis test of parameter $\beta_j$ value using Sample Distribution of Least Square Estimator
+### Hypothesis test of parameter $\beta_j$ using Sample Distribution of Least Square Estimator
 
-With the Sample Distribution of Least Square Estimator we can construct hypothesis test on whether $\beta_j$ value is equal to $0$ or not. If there is no significant evidence that $\beta_j$ is not zero, it may be worthwhile to consider removing the corresponding $x_j$ predictor variable from the model.
+With the Sample Distribution of Least Square Estimator we can construct hypothesis test on whether the value of $\beta_j$ is statistically significant to certain value $c$.  In particular, if we test if $c=0$ not, if there is no significant evidence that $\beta_j$ is not zero, it may be worthwhile to consider removing the corresponding $x_j$ predictor variable from the model.
 
 Let's set up a two tailed test that the  null hypothesis is $\beta_j=c$, where $c=0$ and the alternative hypothesis is $\beta_j \ne c$
 
@@ -48,6 +48,20 @@ we can get $\hat{\sigma^2}$ from [RSS](../wiki/02-Coefficient-of-Determination-a
 
 The subscript $jj$ in ${\left[ \hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
+### Statistically Significant vs Practical Significant
+
+Statistical Significance indicates whether the results observed in a study are likely due to chance or if there's a real effect or relationship between variables. It's typically assessed using p-values or confidence intervals.  e.g. A result is statistically significant if it is unlikely to have occurred by chance alone, according to a predetermined threshold, often a p-value less than 0.05.  It depends heavily on the sample size. With a large enough sample, even very small effects can become statistically significant.
+
+Practical Significance refers to the real-world importance or the magnitude of the effect. Here, the focus is on whether the effect size is large enough to be of value in a practical context, regardless of whether it's statistically significant.  Note an effect might not reach statistical significance due to small sample sizes but could still have practical importance if the effect size is considerable.
+
+Statistical Significance and Practical Significance are related but distinct, and one does not directly imply the other. 
+
+- A study might find a statistically significant result where the difference or effect is so minute that it doesn't matter in practice. For example, a new drug might lower blood pressure by a statistically significant amount, but if this reduction is only 0.5 mmHg, it might not be clinically significant.
+
+- Sometimes an effect that has practical or clinical importance might not be statistically significant due to limitations like small sample sizes, however, the result might suggest a trend or an effect that could be significant with more data.
+
+While statistical significance can inform us about the reliability of the result (i.e., not due to chance), it does not automatically confer practical importance. Conversely, an effect with potential practical significance might require further studies to achieve statistical confirmation. Both forms of significance should be considered when interpreting research findings for application in real-world scenarios.
+
 ### Caveat of t-test on parameter estimator
 
 Running t-test for each of the $\beta$ in the regression model can be troublesome.  Note $\alpha$ of a hypothesis is the probability of committing Type 1 error.  The probability of committing 1 of more type I error of conducting $n$ t-test on $n$ parameter is:
@@ -63,6 +77,8 @@ $$
 &&  &      && \text{1 of the 10 t-test is incorrect!} \\
 \end{alignat*}
 $$
+
+
 
 ## F-test for Regression Model
 
