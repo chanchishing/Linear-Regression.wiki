@@ -80,9 +80,9 @@ $$
 
 
 
-## F-test for Regression Model
+## Partial F-test for Regression Model
 
-To avoid the caveats for t-test on regression parameter, we can conduct a F-test on two regression model with different number of parameters to see which model is doing a better job.
+To avoid the caveats for t-test on regression parameter, we can conduct **Partial F-test** on two regression model with different number of parameters to see which model is doing a better job.
 
 Let $\Omega$ be the "Full" model will all the $p$ numbers of predictors; And $\omega$ be the "Reduced" (simpler) with $q$ predictors, where $q \lt p$, which means $\omega$ is lesser no. of predictors than $\Omega$:
 
@@ -113,6 +113,8 @@ $$
 If the F-test statistics is greater than certain critical value of significant level of $\alpha$ of $F-dist_{(p-q,~n-(p+1))}$, we reject $H_0$ in flavour of we need to look for a model more complicated than $\omega$ to explain the variability of $Y$.
 
 The intuition of the F-test is, if the F-test statistics is small, it means there is not much difference between the $RSS_\omega$ and $RSS_\Omega$, which means the more complex "Full" model does not decrease the RSS (does not explain more of the variability) much even it has more predictors; in that case the simpler model $\omega$ is preferred over the more complex model $\Omega$. 
+
+In ```R```, the ```summary()``` function provides the overall F-test of a model. To conduct partial F-test, we needed to use the ```anova()``` function to compare two models. 
 
 ## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{\vec{y}}$
 
