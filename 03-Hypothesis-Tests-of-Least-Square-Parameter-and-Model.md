@@ -2,7 +2,7 @@
 
 ## Sample Distribution of Least Square Parameter Estimator
 
-We can view the Least Square Estimator as a random variable $\overhat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
+We can view the Least Square Estimator as a random variable $\widehat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
 
 $$
 \begin{alignat*}{4}
