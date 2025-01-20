@@ -8,7 +8,7 @@ If linearity is followed, the fitted and observed value will approx. equal and w
 ### Residual Vs Predicted Value Plot
 <img src="https://github.com/chanchishing/Linear-Regression/blob/main/image/ResidualsvsPredictedValuePlot.png"  width="700" />
 
-If linearity is followed, the mean of the residue predicted value will be zero therefore the Residual Vs Predicted Value Plot will scatter evenly above and below zero for all different predicted values as the left chart above.  The right chart is based on a data set not following linearity indicates that some regions (predicted value smaller than 0 and greater than 2) the residual is above zero and some region (0 < predicted value < 2)is below zero. 
+If linearity is followed, data points on the Residual Vs Predicted Value Plot will scatter evenly above and below zero for all different predicted values similar to the left chart above.  The right chart is based on a data set not following linearity indicates that some regions (predicted value smaller than 0 and greater than 2) the residual is above zero and some region (0 < predicted value < 2)is below zero. 
 
 
 ## 2. Violation of Independence Assumption
