@@ -150,3 +150,20 @@ $$
 $$
 
 Ref: [Difference between Confidential and Prediction Interval](https://www.datacamp.com/blog/confidence-intervals-vs-prediction-intervals)
+
+
+## Quantitive Extrapolation and Qualitative Extrapolation in Prediction
+
+Extrapolation refers to making predictions outside the range of data the model (linear regression model or other models) was trained on. The key difference between *quantitative* and *qualitative* extrapolation lies in *how* and *why* we extend beyond the original training domain:
+
+**Quantitative Extrapolation**  
+- Involves extending the *existing numerical relationship* to values of the predictor(s) (e.g., \( x \)-values) that lie outside of the observed range.  
+- Assumes that the same linear (or otherwise modeled) trend continues beyond the available data.  
+- Example: You have data for monthly sales from January to December, and you use the same linear relationship to predict sales in the following January (i.e., outside your observed window). The model is being used in the same context, just pushed forward or backward in time (a purely *numerical* extension).
+
+**Qualitative Extrapolation**  
+- Involves predicting in a context or under conditions *qualitatively different* from those in the training data.  
+- The underlying phenomena or relationships may not remain the same, and the linear model may no longer capture the correct causal or correlational patterns.  
+- Example: You build a linear regression model to understand how temperature affects the yield of a chemical process within a certain range (say, 20°C to 80°C). Then you attempt to apply the same model to predict behavior at 200°C. Not only are you *numerically* outside the original temperature range, but the process may undergo phase changes or other chemical reactions at high temperatures (a *qualitative* change), invalidating the assumption that the original model was based on.
+
+In practice, **quantitative extrapolation** can still be risky (because any model may fail far outside the training range), but **qualitative extrapolation** is generally more problematic. Once you move into entirely different operational conditions or regimes (where the underlying assumptions break), the model has little basis for reliably predicting outcomes.
