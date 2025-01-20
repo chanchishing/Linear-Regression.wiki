@@ -2,11 +2,11 @@
 
 ## Sample Distribution of Least Square Parameter Estimator
 
-We can view the Least Square Estimator as a random variable $\widehat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\hat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
+We can view the Least Square Estimator as a random variable $\widehat{\vec{\beta}}$ if we resample form the population.  It can be shown that the distribution of the Least Square Parameter Estimator $\widehat{\vec{\beta}}$ is a multivariate normal distribution with expectation (mean) equal to $\vec{\beta}$ and variance $\sigma^2(X^TX)^{-1}$.  
 
 $$
 \begin{alignat*}{4}
-&& \hat{\vec{\beta}}  &\sim N(\vec{\beta},\sigma^2(X^TX)^{-1})  &&\\
+&& \widehat{\vec{\beta}}  &\sim N(\vec{\beta},\sigma^2(X^TX)^{-1})  &&\\
 \end{alignat*}
 $$
 
@@ -31,22 +31,22 @@ It can be shown that the test statistics of $\beta_j$ is as below and it follows
 
 $$
 \begin{alignat*}{4}
-&& \frac {\hat{\beta_j}-c} {\widehat{s.e.(\hat{\beta_j})}} & \sim t(n-(p+1)) && \\
-&& \frac {\hat{\beta_j}} {\widehat{s.e.(\hat{\beta_j})}} & \sim t(n-(p+1)) && \because c=0\\
+&& \frac {\widehat{\beta_j}-c} {\widehat{s.e.(\widehat{\beta_j})}} & \sim t(n-(p+1)) && \\
+&& \frac {\widehat{\beta_j}} {\widehat{s.e.(\widehat{\beta_j})}} & \sim t(n-(p+1)) && \because c=0\\
 \end{alignat*}
 $$
 
-Where the denominator term $\widehat{s.e.(\hat{\beta_j})}$  is the **s**tandard **e**rror estimator of $\hat{\beta_j}$ ;And it can be shown that the **s**tandard **e**rror estimator of $\hat{\beta_j}$ is $\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
+Where the denominator term $\widehat{s.e.(\widehat{\beta_j})}$  is the **s**tandard **e**rror estimator of $\widehat{\beta_j}$ ;And it can be shown that the **s**tandard **e**rror estimator of $\widehat{\beta_j}$ is $\sqrt{{\left[\widehat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}$
 
 $$
 \begin{alignat*}{4}
-&& \cfrac {\hat{\beta_j}} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
+&& \cfrac {\widehat{\beta_j}} {\sqrt{{\left[\widehat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} &\sim t(n-(p+1)) && \\
 \end{alignat*}
 $$
 
-we can get $\hat{\sigma^2}$ from [RSS](../wiki/02-Coefficient-of-Determination-and-Sum-of-Squares#rss-residual-sum-of-squares), $\hat{\sigma^2} = \cfrac{RSS} {n-(p+1)}$ 
+we can get $\widehat{\sigma^2}$ from [RSS](../wiki/02-Coefficient-of-Determination-and-Sum-of-Squares#rss-residual-sum-of-squares), $\widehat{\sigma^2} = \cfrac{RSS} {n-(p+1)}$ 
 
-The subscript $jj$ in ${\left[ \hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote taking the product of $\hat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
+The subscript $jj$ in ${\left[ \widehat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}$, denote taking the product of $\widehat{\sigma^2}$ with diagonal element from $(X^TX)^{-1}$ to estimate the variance of $\beta_j$.
 
 ### Statistically Significant vs Practical Significant
 
@@ -116,36 +116,36 @@ The intuition of the F-test is, if the F-test statistics is small, it means ther
 
 In ```R```, the ```summary()``` function provides the overall F-test of a model. To conduct partial F-test, we needed to use the ```anova()``` function to compare two models. 
 
-## Confidence Interval of parameter, $\hat{\beta_j}$ and predicted response $\hat{\vec{y}}$
+## Confidence Interval of parameter, $\widehat{\beta_j}$ and predicted response $\widehat{\vec{y}}$
 
 _**Confidence interval of parameter estimator**_
 
-- Two-tailed confidence interval of each element $\hat{\beta_j}$ of $\hat{\vec{\beta}}$ is:
+- Two-tailed confidence interval of each element $\widehat{\beta_j}$ of $\widehat{\vec{\beta}}$ is:
 
 $$
 \begin{alignat*}{4}
-&& &\hat{\beta_j} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\left[\hat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} && \text{where $j=0,1,\cdots,p$}\\
+&& &\widehat{\beta_j} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\left[\widehat{\sigma^2}{(X^TX)}^{-1}\right]}_{jj}}} && \text{where $j=0,1,\cdots,p$}\\
 \end{alignat*}
 $$
 
 _**Confidence interval for the mean of the response**_
 
-- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to find the response $\hat{y}$ using the fitted model parameter $\hat{\vec{\beta}}$, the two-tailed _confidence interval for the mean of the response_$\hat{y}$ is:
+- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ to find the response $\widehat{y}$ using the fitted model parameter $\widehat{\vec{\beta}}$, the two-tailed _confidence interval for the mean of the response_$\widehat{y}$ is:
 
 $$
 \begin{alignat*}{4}
-&&  &\vec{y} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\hat{\vec{y^\*}}=\vec{x^\*}\hat{\vec{\beta}}$} \\
+&&  &\vec{y} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\widehat{\sigma^2}\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T}}} && \text{where $\widehat{\vec{y^\*}}=\vec{x^\*}\widehat{\vec{\beta}}$} \\
 \end{alignat*}
 $$
 
 _**Prediction interval for the mean of the response**_
 
-- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ not used in **fitting/training of the model** to find the **predicted** response $\hat{y^\*}$ using the fitted model parameter $\hat{\vec{\beta}}$ taking into account of the **increased variability** of the (new) an individual data point observation does not always occurred at the mean, the two-tailed _prediction interval for the mean of the response_$\hat{y^\*}$ is:
+- Given a input row vector $\vec{x^\*}$ of value $(1,x_1^\*,x_2^\*,\cdots,x_p^\*)$ not used in **fitting/training of the model** to find the **predicted** response $\widehat{y^\*}$ using the fitted model parameter $\widehat{\vec{\beta}}$ taking into account of the **increased variability** of the (new) an individual data point observation does not always occurred at the mean, the two-tailed _prediction interval for the mean of the response_$\widehat{y^\*}$ is:
 
 
 $$
 \begin{alignat*}{4}
-&&  &\vec{y^\*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\hat{\sigma^2} \left[\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T + 1 \right]}}} && \text{where $\hat{\vec{y^\*}}=\vec{x^\*}\hat{\vec{\beta}}$} \\
+&&  &\vec{y^\*} \pm t_{(\frac{\alpha}{2},n-(p+1))} {\sqrt{{\widehat{\sigma^2} \left[\vec{x^\*}{(X^TX)}^{-1}{\vec{x^\*}}^T + 1 \right]}}} && \text{where $\widehat{\vec{y^\*}}=\vec{x^\*}\widehat{\vec{\beta}}$} \\
 \end{alignat*}
 $$
 
