@@ -27,7 +27,7 @@ The successive residual plot plot the a residual ($\hat{\epsilon_i}$) against th
 
 ### Durbin-Watson test
 
-Let's assume the error term of a data point is $\epsilon_i$ and it is related the previous error term $\epsilon_{i-1}$in the follow way.  And the strength of the relation is governed by the value of $\rho$ (which is the correlation between successive residual) plus some normal randomness, so we have:
+Let's assume the error term of a data point is $\epsilon_i$ and it is related the previous error term $\epsilon_{i-1}$ in the follow way.  And the strength of the relation is governed by the value of $\rho$ (which is the correlation between successive residual) plus some normal randomness, so we have:
 
 $$
 \begin{alignat*}{4}
