@@ -51,14 +51,14 @@ Given all these shortfalls, these methods are often used due to it is easy to us
 
 Assume the universal true relationship function $f(x_{true})$ of the response and $x_{true}$ represent the universal true set of predictor that predicts the response.
 
-To find $f(x_{true})$, we come up with  $n$ different models, $g_n(x)'s$ to model the behavior of as close to $f(x_{true})$as possible.  The parameter space of each the $g_n()'s$ can be different as we don't know the real true elements of the universal true set, $x{true}$ of $f(x_{true})$.
+To find $f(x_{true})$, we come up with  $n$ different models, $g_n(x)'s$ to model the behavior of as close to $f(x_{true})$ as possible.  The parameter space of each the $g_n()'s$ can be different as we don't know the real true elements of the universal true set, $x_{true}$ of $f(x_{true})$.
 
 It is just to say that each of these $g_n()$ will have different parameter set.  Such as $g_1(x),g_2(x),g_3(x^*),g_4(x^\uparrow), \cdots,g_n(x^!)$.  And the best module, would be the $g_n(x)$ that is closet to $f(x)$.  (The $g_n(x)$ has the minimal distance to $f(x)$ is the best model.) 
 
 
 ### Akaike Information Criterion (AIC)
 
-It turn out we can write out the distance between $g_n(x)$ and $f(x) as follow ($D_{KL}$ namely the Kullback-Leibler distance)
+It turn out we can write out the distance between $g_n(x)$ and $f(x)$ as follow ($D_{KL}$ namely the Kullback-Leibler distance)
 
 $$
 \begin{alignat*}{4}
@@ -128,11 +128,11 @@ Bayesian statisticians derive a different metrics to measure model performance o
 
 $$
 \begin{alignat*}{4}
-&& BIC(g(x;\widehat{\beta})) &= log(n)(p+1) - 2~logL(\widehat\{\beta})  && \\
+&& BIC(g(x;\widehat{\beta})) &= log(n)(p+1) - 2~log(L(\widehat\{\beta}))  && \\
 \end{alignat*}
 $$ 
 
-Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  When compare to AIC, the BIC assign a bigger penalty on the number of predictor when the no. of row,$n$, is greater than 8 ($log(8)=2.08$).
+Compare the BIC formula to the AIC, the only difference is in the first term, the BIC is $log(n)(p+1)$ and the AIC is $2(p+1)$.  When compare to AIC, the BIC assign a bigger penalty on the number of predictor when the no. of row, $n$, is greater than 8 ($log(8)=2.08$).
 
 ### Adjusted $R^2$
 
