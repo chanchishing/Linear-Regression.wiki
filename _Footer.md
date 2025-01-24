@@ -1,1 +1,0 @@
-[Diagrams are copied from here]https://www.coursera.org/learn/modern-regression-analysis-in-r/home/week/7
