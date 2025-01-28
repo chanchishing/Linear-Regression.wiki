@@ -6,7 +6,7 @@ Table of Contents
 
 * [01 Linear Regression Model](https://github.com/chanchishing/Linear-Regression/wiki/01-Linear-Regression-Model)
 
-* []()
+* [02 Coefficient of Determination and Sum of Squares](https://github.com/chanchishing/Linear-Regression/wiki/02-Coefficient-of-Determination-and-Sum-of-Squares)
 
 * []()
 
