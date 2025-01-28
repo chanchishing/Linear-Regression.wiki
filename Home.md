@@ -12,4 +12,4 @@ Table of Contents
 
 * [04 Violation of Linear Regression Assumptions and Fix](https://github.com/chanchishing/Linear-Regression/wiki/04-Violation-of-Linear-Regression-Assumptions-and-Fix)
 
-* []()
+* [05 Model Selection](https://github.com/chanchishing/Linear-Regression/wiki/05-Model-Selection)
