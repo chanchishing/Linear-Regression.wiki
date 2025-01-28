@@ -10,6 +10,6 @@ Table of Contents
 
 * [03 Hypothesis Tests of Least Square Parameter and Model](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model)
 
-* []()
+* [04 Violation of Linear Regression Ass](https://github.com/chanchishing/Linear-Regression/wiki/04-Violation-of-Linear-Regression-Assumptions-and-Fix)
 
 * []()
