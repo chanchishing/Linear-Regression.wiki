@@ -8,7 +8,7 @@ Table of Contents
 
 * [02 Coefficient of Determination and Sum of Squares](https://github.com/chanchishing/Linear-Regression/wiki/02-Coefficient-of-Determination-and-Sum-of-Squares)
 
-* []()
+* [03 Hypothesis Tests of Least Square Parameter and Model](https://github.com/chanchishing/Linear-Regression/wiki/03-Hypothesis-Tests-of-Least-Square-Parameter-and-Model)
 
 * []()
 
